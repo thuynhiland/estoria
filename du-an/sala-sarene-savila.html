@@ -55,6 +55,12 @@ footer{background:#081A2C;color:#8D9AAA;font-size:12.5px;padding:24px max(5vw,16
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600;color:var(--mute)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.gal img{cursor:zoom-in}
+.lbx{position:fixed;inset:0;z-index:100;background:rgba(6,16,28,.94);display:none;overflow:hidden;touch-action:none}
+.lbx.on{display:block}.lbx img{position:absolute;left:50%;top:50%;max-width:none;transform-origin:0 0;user-select:none;-webkit-user-drag:none}
+.lbx .ctl{position:absolute;right:14px;top:14px;display:flex;gap:8px;z-index:2}
+.lbx button{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:rgba(15,42,68,.85);color:var(--gold2);font-size:22px;cursor:pointer}
+.lbx .cap2{position:absolute;left:0;right:0;bottom:12px;text-align:center;color:#D9E0E8;font-size:13px}
 </style></head><body>
 <header class="top"><div class="wrap"><a class="logo" href="../index.html">ESTORIA</a>
 <nav aria-label="Menu chính"><a href="../index.html">Trang chủ</a><a href="../index.html#cau-chuyen">Giới thiệu</a><a href="../index.html#du-an">Dự án</a><a href="../index.html#ky-gui">Ký gửi – Cho thuê – Chuyển nhượng</a><a href="../tin-tuc/index.html">Tin tức</a><a href="#lien-he">Liên hệ</a></nav>
@@ -80,5 +86,17 @@ footer{background:#081A2C;color:#8D9AAA;font-size:12.5px;padding:24px max(5vw,16
 <p style="font-size:22px;color:#F7F4EC;margin-top:18px">Hotline / Zalo: <b><a href="tel:0815937937" style="text-decoration:none">0815 937 937</a></b></p>
 <a class="btn" href="../index.html#ky-gui">Để lại thông tin</a></div></section>
 <footer><div class="wrap">ESTORIA là trang thông tin của chuyên viên tư vấn bất động sản độc lập, không phải website chính thức của chủ đầu tư. Tên dự án và thương hiệu thuộc về chủ sở hữu tương ứng. Thông tin mang tính tham khảo; giá, chính sách bán hàng, tiến độ theo văn bản của chủ đầu tư tại thời điểm giao dịch. Cập nhật: 05/12/2026. © 2026 ESTORIA.</div></footer>
+<div class="lbx" id="lbx" role="dialog" aria-label="Xem ảnh phóng to"><div class="ctl"><button type="button" id="zin" aria-label="Phóng to">+</button><button type="button" id="zout" aria-label="Thu nhỏ">−</button><button type="button" id="zx" aria-label="Đóng">×</button></div><img id="lbi" alt=""><div class="cap2">Cuộn chuột hoặc chụm hai ngón để phóng to · kéo để di chuyển</div></div>
+<script>{const L=document.getElementById('lbx'),I=document.getElementById('lbi');let s=1,x=0,y=0,dr=null,pts=new Map(),d0=0,s0=1;
+function ap(){I.style.transform=`translate(${x}px,${y}px) scale(${s})`}
+function fit(){const W=innerWidth,H=innerHeight;s=Math.min(W/I.naturalWidth,H/I.naturalHeight)*.95;x=-I.naturalWidth*s/2;y=-I.naturalHeight*s/2;ap()}
+function zoom(f,cx=innerWidth/2,cy=innerHeight/2){const ox=cx-innerWidth/2,oy=cy-innerHeight/2;x=ox-(ox-x)*f;y=oy-(oy-y)*f;s*=f;ap()}
+document.querySelectorAll('.gal img').forEach(im=>im.addEventListener('click',()=>{I.src=im.src;I.alt=im.alt;L.classList.add('on');I.complete?fit():I.onload=fit}));
+document.getElementById('zin').onclick=()=>zoom(1.4);document.getElementById('zout').onclick=()=>zoom(1/1.4);document.getElementById('zx').onclick=()=>L.classList.remove('on');
+addEventListener('keydown',e=>{if(e.key==='Escape')L.classList.remove('on')});
+L.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY<0?1.15:1/1.15,e.clientX,e.clientY)},{passive:false});
+L.addEventListener('pointerdown',e=>{if(e.target.tagName==='BUTTON')return;pts.set(e.pointerId,e);if(pts.size===1)dr={x:e.clientX-x,y:e.clientY-y};if(pts.size===2){const[a,b]=[...pts.values()];d0=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);s0=s}});
+L.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,e);if(pts.size===2){const[a,b]=[...pts.values()];const d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);zoom((s0*d/d0)/s,(a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2)}else if(dr){x=e.clientX-dr.x;y=e.clientY-dr.y;ap()}});
+['pointerup','pointercancel','pointerleave'].forEach(t=>L.addEventListener(t,e=>{pts.delete(e.pointerId);if(pts.size<2)d0=0;if(!pts.size)dr=null}));}</script>
 <script>{new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})}</script>
 </body></html>
