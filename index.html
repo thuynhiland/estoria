@@ -74,30 +74,8 @@ nav a:hover{background:rgba(255,255,255,.08);color:var(--gold2)}
 .sun{transform-origin:center;animation:rise 4s ease-out both}
 @keyframes rise{from{transform:translateY(40px);opacity:.3}to{transform:none;opacity:1}}
 </style>
-<section class="hero" id="trang-chu">
- <svg class="scene" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-  <defs>
-   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2038"/><stop offset=".55" stop-color="#1D4469"/><stop offset=".8" stop-color="#C9A06A"/><stop offset="1" stop-color="#E9CFA0"/></linearGradient>
-   <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A5578"/><stop offset="1" stop-color="#0B2038"/></linearGradient>
-   <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FBE7BF"/><stop offset="1" stop-color="#FBE7BF" stop-opacity="0"/></radialGradient>
-   <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".35" stop-color="#0F2A44" stop-opacity="0"/><stop offset="1" stop-color="#0F2A44" stop-opacity=".92"/></linearGradient>
-  </defs>
-  <rect width="1440" height="800" fill="url(#sky)"/>
-  <g class="sun"><circle cx="1040" cy="520" r="210" fill="url(#glow)"/><circle cx="1040" cy="520" r="62" fill="#F6DDA8"/></g>
-  <g fill="#132F4C" opacity=".85">
-   <rect x="640" y="380" width="46" height="180"/><rect x="694" y="330" width="58" height="230"/><rect x="760" y="400" width="40" height="160"/><rect x="808" y="300" width="64" height="260"/><rect x="880" y="360" width="44" height="200"/><rect x="1160" y="390" width="52" height="170"/><rect x="1220" y="340" width="40" height="220"/><rect x="1268" y="410" width="70" height="150"/><path d="M930 560V280l26-40 26 40v280z"/>
-  </g>
-  <g fill="#F6DDA8" opacity=".55">
-   <rect x="704" y="350" width="6" height="8"/><rect x="722" y="380" width="6" height="8"/><rect x="820" y="330" width="6" height="8"/><rect x="846" y="360" width="6" height="8"/><rect x="944" y="320" width="6" height="8"/><rect x="1232" y="370" width="6" height="8"/>
-  </g>
-  <rect y="556" width="1440" height="244" fill="url(#sea)"/>
-  <g stroke="#F6DDA8" stroke-linecap="round" opacity=".7">
-   <path d="M960 590h160" stroke-width="3"/><path d="M990 620h100" stroke-width="2.5"/><path d="M1010 650h60" stroke-width="2"/><path d="M1025 680h30" stroke-width="2"/>
-  </g>
-  <path d="M0 640c120-30 260-34 380-8s220 22 300-4v172H0z" fill="#0D2540"/>
-  <g fill="#0A1C31"><path d="M70 640c0-60 40-96 40-96s40 36 40 96z"/><path d="M180 632c0-46 30-74 30-74s30 28 30 74z"/><rect x="260" y="590" width="120" height="50"/><path d="M250 592l70-40 70 40z"/></g>
-  <rect width="1440" height="800" fill="url(#fade)"/>
- </svg>
+<section class="hero" id="trang-chu" style="background:#0F2A44 url(img/can-gio-nha-hat-song-xanh.jpg) center/cover no-repeat">
+ <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,32,56,.88) 0%,rgba(11,32,56,.55) 50%,rgba(11,32,56,.15) 100%),linear-gradient(0deg,rgba(11,32,56,.85) 0%,rgba(11,32,56,0) 45%)"></div><span style="position:absolute;right:12px;bottom:10px;font-size:11px;color:#D9E0E8;opacity:.85;z-index:1">Nhà hát Sóng Xanh, Vinhomes Green Paradise – phối cảnh chủ đầu tư</span>
  <div class="in">
   <h1>Mỗi bất động sản là <em>một câu chuyện giá trị</em></h1>
   <p>ESTORIA tuyển chọn bất động sản cao cấp tại TP.HCM và khu Nam, tư vấn theo nhu cầu thật của từng gia đình: an cư, nghỉ dưỡng hay tích sản dài hạn.</p>
@@ -279,9 +257,9 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
 <script>
 {
 const P=[
- {img:"img/can-gio-vinh-tien-thuc-te.jpg",cap:"Ảnh thực tế Vịnh Tiên, 11/2026",u:"du-an/vinhomes-green-paradise-can-gio.html",n:"Vinhomes Green Paradise Cần Giờ",l:"Cần Giờ, TP.HCM",t:"Đô thị biển",h:["Đô thị biển quy mô lớn của Vinhomes","Phân khu Vịnh Tiên, Vịnh Ngọc","Nhà phố, biệt thự, shophouse"],c:["#1C4F74","#6FA8C7","#E9CFA0"]},
- {img:"img/saigon-park-mat-bang-lien-ke-60m2.jpg",cap:"Mặt bằng mẫu liền kề 60 m² – CĐT",u:"du-an/vinhomes-saigon-park.html",n:"Vinhomes Saigon Park",l:"Hóc Môn, TP.HCM",t:"Đô thị cửa ngõ",h:["Cửa ngõ Tây Bắc TP.HCM","Phân khu Global Park, Ivy Park","Nhà phố, biệt thự, shophouse"],c:["#163A5C","#4E7FA6","#C9A96A"]},
- {u:"du-an/the-global-city.html",n:"The Global City",l:"An Phú, TP. Thủ Đức",t:"Trung tâm mới",h:["117,4 ha, Masterise Homes","Kênh đào nhạc nước, phố SOHO","Nhà phố, biệt thự, căn hộ"],c:["#0F2A44","#3D6A93","#DCC49A"]},
+ {img:"img/can-gio-nha-hat-song-xanh.jpg",cap:"Nhà hát Sóng Xanh – phối cảnh CĐT",u:"du-an/vinhomes-green-paradise-can-gio.html",n:"Vinhomes Green Paradise Cần Giờ",l:"Cần Giờ, TP.HCM",t:"Đô thị biển",h:["Đô thị biển quy mô lớn của Vinhomes","Phân khu Vịnh Tiên, Vịnh Ngọc","Nhà phố, biệt thự, shophouse"],c:["#1C4F74","#6FA8C7","#E9CFA0"]},
+ {u:"du-an/vinhomes-saigon-park.html",n:"Vinhomes Saigon Park",l:"Hóc Môn, TP.HCM",t:"Đô thị cửa ngõ",h:["Cửa ngõ Tây Bắc TP.HCM","Phân khu Global Park, Ivy Park","Nhà phố, biệt thự, shophouse"],c:["#163A5C","#4E7FA6","#C9A96A"]},
+ {img:"img/the-global-city-phoi-canh.jpg",cap:"Phối cảnh – tư liệu CĐT",u:"du-an/the-global-city.html",n:"The Global City",l:"An Phú, TP. Thủ Đức",t:"Trung tâm mới",h:["117,4 ha, Masterise Homes","Kênh đào nhạc nước, phố SOHO","Nhà phố, biệt thự, căn hộ"],c:["#0F2A44","#3D6A93","#DCC49A"]},
  {img:"img/sala-phoi-canh-tong-quan.jpg",cap:"Phối cảnh – tư liệu CĐT",u:"du-an/sala-sarene-savila.html",n:"Sala – Sarene, Savila",l:"Thủ Thiêm, TP. Thủ Đức",t:"Thủ Thiêm",h:["Đại Quang Minh – THACO","Sarene: 493 căn hộ, 4 tháp","Savila: 56 Sky Villa, 4 căn/sàn"],c:["#12304E","#5B88AE","#E2C893"]},
  {u:"du-an/eco-retreat.html",n:"Eco Retreat",l:"Bến Lức, Long An",t:"Sinh thái",h:["Khoảng 220 ha, Ecopark","Quy hoạch 1/500 năm 2024","Nhà phố, biệt thự, căn hộ"],c:["#173B4F","#5E9A9C","#E4D1A4"]},
  {u:"du-an/blanca-city.html",n:"Blanca City",l:"Đường 3 Tháng 2, Vũng Tàu",t:"Đô thị biển",h:["Khoảng 96,6 ha, Sun Group","Công viên nước Sun World","Nhà phố, biệt thự Casa, căn hộ"],c:["#1A4566","#86B4CF","#F0DCB0"]},
