@@ -55,7 +55,7 @@ nav a:hover{background:rgba(255,255,255,.08);color:var(--gold2)}
    <div><b>ESTORIA</b><span>Bất động sản và câu chuyện giá trị</span></div>
   </a>
   <nav aria-label="Menu chính">
-   <a href="#trang-chu">Trang chủ</a><a href="#cau-chuyen">Giới thiệu</a><a href="#du-an">Dự án</a><a href="#ky-gui">Ký gửi – Cho thuê – Chuyển nhượng</a><a href="tin-tuc/index.html">Tin tức</a><a href="#lien-he">Liên hệ</a>
+   <a href="#trang-chu">Trang chủ</a><a href="gioi-thieu.html">Giới thiệu</a><a href="#du-an">Dự án</a><a href="#ky-gui">Ký gửi – Cho thuê – Chuyển nhượng</a><a href="tin-tuc/index.html">Tin tức</a><a href="#lien-he">Liên hệ</a>
   </nav>
   <a class="hot" href="tel:0815937937">☎ 0815 937 937</a>
  </div>
@@ -100,6 +100,7 @@ nav a:hover{background:rgba(255,255,255,.08);color:var(--gold2)}
   <div>
    <h2>Bất động sản và câu chuyện giá trị</h2>
    <p class="lead">ESTORIA không chỉ giới thiệu một căn nhà. Chúng tôi giúp anh/chị hiểu vì sao căn đó đáng sở hữu: vị trí trong luồng di chuyển thật, tiện ích đã vận hành, pháp lý có số văn bản, bài toán vốn rõ ràng theo từng phương án thanh toán. Khi đã chọn, chúng tôi tiếp tục đồng hành ở các bước cho thuê, ký gửi và chuyển nhượng.</p>
+   <p style="margin-top:22px"><a class="btn gold" href="gioi-thieu.html">Tìm hiểu về ESTORIA →</a></p>
   </div>
   <div class="vals">
    <div class="val"><span class="n">i</span><div><h3>Chọn lọc</h3><p>Chỉ giới thiệu dự án và căn có hồ sơ rõ, phù hợp mục tiêu của từng khách.</p></div></div>
@@ -261,8 +262,8 @@ const P=[
  {img:"img/saigon-park-phoi-canh-tong-the.jpg",cap:"Phối cảnh tổng thể – CĐT",u:"du-an/vinhomes-saigon-park.html",n:"Vinhomes Saigon Park",l:"Hóc Môn, TP.HCM",t:"Đô thị cửa ngõ",h:["Cửa ngõ Tây Bắc TP.HCM","Phân khu Global Park, Ivy Park","Nhà phố, biệt thự, shophouse"],c:["#163A5C","#4E7FA6","#C9A96A"]},
  {img:"img/the-global-city-phoi-canh.jpg",cap:"Phối cảnh – tư liệu CĐT",u:"du-an/the-global-city.html",n:"The Global City",l:"An Phú, TP. Thủ Đức",t:"Trung tâm mới",h:["117,4 ha, Masterise Homes","Kênh đào nhạc nước, phố SOHO","Nhà phố, biệt thự, căn hộ"],c:["#0F2A44","#3D6A93","#DCC49A"]},
  {img:"img/sala-phoi-canh-tong-quan.jpg",cap:"Phối cảnh – tư liệu CĐT",u:"du-an/sala-sarene-savila.html",n:"Sala – Sarene, Savila",l:"Thủ Thiêm, TP. Thủ Đức",t:"Thủ Thiêm",h:["Đại Quang Minh – THACO","Sarene: 493 căn hộ, 4 tháp","Savila: 56 Sky Villa, 4 căn/sàn"],c:["#12304E","#5B88AE","#E2C893"]},
- {u:"du-an/eco-retreat.html",n:"Eco Retreat",l:"Bến Lức, Long An",t:"Sinh thái",h:["Khoảng 220 ha, Ecopark","Quy hoạch 1/500 năm 2024","Nhà phố, biệt thự, căn hộ"],c:["#173B4F","#5E9A9C","#E4D1A4"]},
- {u:"du-an/blanca-city.html",n:"Blanca City",l:"Đường 3 Tháng 2, Vũng Tàu",t:"Đô thị biển",h:["Khoảng 96,6 ha, Sun Group","Công viên nước Sun World","Nhà phố, biệt thự Casa, căn hộ"],c:["#1A4566","#86B4CF","#F0DCB0"]},
+ {img:"img/eco-retreat-phoi-canh.jpg",cap:"Phối cảnh – tư liệu CĐT",u:"du-an/eco-retreat.html",n:"Eco Retreat",l:"Bến Lức, Long An",t:"Sinh thái",h:["Khoảng 220 ha, Ecopark","Quy hoạch 1/500 năm 2024","Nhà phố, biệt thự, căn hộ"],c:["#173B4F","#5E9A9C","#E4D1A4"]},
+ {img:"img/blanca-city-toan-canh.jpg",cap:"Phối cảnh – tư liệu Sun Group",u:"du-an/blanca-city.html",n:"Blanca City",l:"Đường 3 Tháng 2, Vũng Tàu",t:"Đô thị biển",h:["Khoảng 96,6 ha, Sun Group","Công viên nước Sun World","Nhà phố, biệt thự Casa, căn hộ"],c:["#1A4566","#86B4CF","#F0DCB0"]},
  {n:"Căn hộ trung tâm TP.HCM",l:"Quận 1, Bình Thạnh, Thủ Thiêm",t:"Trung tâm",h:["Căn hộ cao cấp khu trung tâm","Hợp ở thực và cho thuê","Danh sách dự án đang cập nhật"],c:["#0E2740","#355F86","#D6BC86"]}
 ];
 const art=(c,i)=>`<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset=".7" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient></defs><rect width="400" height="250" fill="url(#g${i})"/><circle cx="${300-i*22}" cy="160" r="30" fill="${c[2]}" opacity=".85"/>${i%2?`<g fill="${c[0]}" opacity=".8"><rect x="60" y="${110-i*4}" width="34" height="100"/><rect x="100" y="80" width="44" height="130"/><rect x="150" y="120" width="30" height="90"/><rect x="186" y="96" width="40" height="114"/></g>`:`<path d="M0 200c60-24 130-28 200-8s140 18 200-6v64H0z" fill="${c[0]}" opacity=".85"/><g fill="${c[0]}"><path d="M40 196c0-34 22-54 22-54s22 20 22 54z"/><rect x="110" y="170" width="70" height="28"/><path d="M104 172l41-22 41 22z"/></g>`}<text x="16" y="238" class="ph">Ảnh minh họa – sẽ thay ảnh CĐT</text></svg>`;
@@ -282,3 +283,5 @@ document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();co
 </script>
 </body>
 </html>
+
+</body></html>
