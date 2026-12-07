@@ -68,6 +68,45 @@ footer{background:#081A2C;color:#8D9AAA;font-size:12.5px;padding:24px max(5vw,16
 .slogan em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#F6E3B0 0%,#D9B871 45%,#F1DCA4 70%,#C9A35E 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;padding-right:.08em}
 .logo span{color:#E4CC92!important;letter-spacing:.06em!important;font-style:italic;font-family:"Playfair Display",Georgia,serif!important;font-size:12.5px!important}
 </style>
+<style id="fx">
+.kb{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0;transform-origin:60% 40%;animation:kb 22s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
+.ab-hero::before{z-index:1}.ab-hero .wrap,.hero .in,.hero>.wrap{position:relative;z-index:2}
+.fx-in{opacity:0;transform:translateY(22px);animation:fxin .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes fxin{to{opacity:1;transform:none}}
+.slogan em{background-size:220% 100%!important;animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+article.pj,.card,.post,figure{transition:transform .35s ease,box-shadow .35s ease}
+article.pj:hover,.card:hover,.post:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(10,30,55,.18)}
+article.pj .img,figure{overflow:hidden}
+article.pj .img img,article.pj .img,figure img{transition:transform .8s ease}
+article.pj:hover .img img,figure:hover img{transform:scale(1.06)}
+h2{position:relative}
+.rv h2::after,h2.rv::after{content:"";display:block;width:0;height:2px;margin-top:14px;background:linear-gradient(90deg,#C9A96A,#F1DCA4);transition:width 1s .3s ease}
+.rv.on h2::after,h2.rv.on::after{width:64px}
+@media (prefers-reduced-motion:reduce){.kb,.slogan em,.fx-in{animation:none!important;opacity:1;transform:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ document.querySelectorAll('section.hero,section.ab-hero').forEach(function(h){
+  var bg=getComputedStyle(h).backgroundImage;
+  if(bg&&bg.indexOf('url(')>-1&&!h.querySelector('.kb')){var k=document.createElement('div');k.className='kb';k.setAttribute('aria-hidden','true');k.style.backgroundImage=bg;h.insertBefore(k,h.firstChild);h.style.backgroundImage='none';}
+  var box=h.querySelector('.in,.wrap');
+  if(box&&!red){Array.prototype.forEach.call(box.children,function(c,i){c.classList.add('fx-in');c.style.animationDelay=(0.12+i*0.14)+'s';});}
+ });
+ if(red||!('IntersectionObserver' in window))return;
+ var els=document.querySelectorAll('main section .wrap>h2, section.band .wrap>h2, article.pj, .card, .post, figure, .val, .step');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+ els.forEach(function(el,i){if(el.closest('.hero,.ab-hero,.fab'))return;el.classList.add('rv');el.style.transitionDelay=((i%3)*0.08)+'s';io.observe(el);});
+});
+</script>
+<link rel="canonical" href="https://estoria.vn/du-an/palm-river.html">
+<meta property="og:url" content="https://estoria.vn/du-an/palm-river.html">
+<meta property="og:image" content="https://estoria.vn/img/estoria-og.jpg">
+<meta property="og:site_name" content="ESTORIA">
 </head><body>
 <header class="top"><div class="wrap"><a class="logo" href="../index.html">ESTORIA</a>
 <nav aria-label="Menu chính"><a href="../index.html">Trang chủ</a><a href="../gioi-thieu.html">Giới thiệu</a><a href="../index.html#du-an">Dự án</a><a href="../index.html#ky-gui">Ký gửi – Cho thuê – Chuyển nhượng</a><a href="../tin-tuc/index.html">Tin tức</a><a href="#lien-he">Liên hệ</a></nav>
