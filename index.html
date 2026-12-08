@@ -151,7 +151,7 @@ nav a:hover{background:rgba(255,255,255,.08);color:var(--gold2)}
    <p style="margin-top:22px"><a class="btn gold" href="gioi-thieu.html">Tìm hiểu về ESTORIA →</a></p>
   </div>
   <div class="vals">
-   <div class="val"><span class="n">i</span><div><h3>Chọn lọc</h3><p>Chỉ giới thiệu dự án và căn có hồ sơ rõ, phù hợp mục tiêu của từng khách.</p></div></div>
+   <div class="val"><span class="n">i</span><div><h3>Chọn lọc</h3><p>Đề xuất bất động sản dựa trên vị trí, chất lượng phát triển, hồ sơ pháp lý và nhu cầu của từng khách hàng.</p></div></div>
    <div class="val"><span class="n">ii</span><div><h3>Minh bạch</h3><p>Mỗi số liệu ghi nguồn và ngày cập nhật; không hứa hẹn lợi nhuận.</p></div></div>
    <div class="val"><span class="n">iii</span><div><h3>Đồng hành dài hạn</h3><p>Từ chọn căn, nhận nhà đến khai thác cho thuê và chuyển nhượng về sau.</p></div></div>
   </div>
@@ -232,9 +232,10 @@ textarea{min-height:90px;resize:vertical}
     <label id="lb2">Giá mong muốn<input id="gia" placeholder="Ví dụ: 8,5 tỷ"></label>
     <label class="full">Ghi chú<textarea id="gc" placeholder="Diện tích, hướng, tình trạng nội thất, thời gian…"></textarea></label>
    </div>
-   <p style="margin:18px 0 0"><button class="btn gold" type="submit">Gửi thông tin</button></p>
+   <label style="display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:14px"><input type="checkbox" id="dy" style="width:auto;margin-top:4px"> <span>Tôi đồng ý để ESTORIA dùng thông tin này để liên hệ và tư vấn theo nhu cầu đã gửi. <a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></span></label>
+   <p style="margin:18px 0 0"><button class="btn gold" type="submit">Gửi qua Zalo</button></p>
    <div class="ok" id="ok" role="status"></div>
-   <p class="demo">Bản demo: form chưa gửi đi đâu. Bản thật sẽ chuyển thông tin về Google Sheet hoặc email của chị.</p>
+   <p class="demo">Bấm gửi, nội dung được sao chép sẵn và Zalo của ESTORIA (0815 937 937) sẽ mở ra để anh/chị dán và gửi.</p>
   </form>
  </div>
 <div class="wrap" id="cho-thue" style="margin-top:clamp(40px,6vw,72px)">
@@ -297,7 +298,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
     <p style="font-size:18px;color:#F7F4EC;margin:0">Hotline / Zalo: <b><a href="tel:0815937937">0815 937 937</a></b></p>
    </div>
    <div><h3>Dự án</h3><ul id="fpj"></ul></div>
-   <div><h3>Dịch vụ</h3><ul><li><a href="#ky-gui">Ký gửi bán</a></li><li><a href="#ky-gui">Ký gửi cho thuê</a></li><li><a href="#cho-thue">Căn chuyển nhượng</a></li><li><a href="#tin-tuc">Góc tư vấn</a></li></ul></div>
+   <div><h3>Dịch vụ</h3><ul><li><a href="#ky-gui">Ký gửi bán</a></li><li><a href="#ky-gui">Ký gửi cho thuê</a></li><li><a href="#cho-thue">Căn chuyển nhượng</a></li><li><a href="#tin-tuc">Góc tư vấn</a></li><li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></li></ul></div>
   </div>
   <p class="legal">ESTORIA là trang thông tin của chuyên viên tư vấn bất động sản độc lập, không phải website chính thức của chủ đầu tư. Tên dự án và thương hiệu thuộc về chủ sở hữu tương ứng. Thông tin, hình ảnh mang tính tham khảo; giá, chính sách bán hàng và tiến độ theo văn bản của chủ đầu tư tại thời điểm giao dịch. © 2026 ESTORIA.</p>
  </div>
@@ -323,12 +324,12 @@ document.getElementById('fpj').innerHTML=P.map(p=>`<li><a href="${p.u||'#du-an'}
 document.getElementById('da').innerHTML=P.map(p=>`<option>${esc(p.n)}</option>`).join('')+'<option>Dự án khác</option>';
 const B=[["Tài chính","Vinhomes Hóc Môn giãn xây: hiểu đúng cách thanh toán trước khi chọn căn","tin-tuc/vinhomes-hoc-mon-gian-xay-thang-12-2026.html","07/12/2026"],["Chính sách","Chính sách bán hàng Vinhomes Green Paradise Cần Giờ từ 01/12/2026: có gì mới?","tin-tuc/chinh-sach-vinhomes-green-paradise-thang-12-2026.html","05/12/2026"],["Hạ tầng","Hạ tầng kết nối Cần Giờ tháng 12/2026: công trình nào đã xong, công trình nào đang làm?","tin-tuc/ha-tang-can-gio-cap-nhat-thang-12-2026.html","05/12/2026"],["Ký gửi","Ký gửi bán bất động sản: quy trình, hồ sơ và những điều chủ nhà nên biết","",""]];
 document.getElementById('posts').innerHTML=B.map(b=>b[2]?`<a class="post" href="${b[2]}" style="text-decoration:none"><small>${esc(b[0])} · ${b[3]}</small><h3>${esc(b[1])}</h3><p>Đọc bài →</p></a>`:`<article class="post"><small>${esc(b[0])}</small><h3>${esc(b[1])}</h3><p>Sắp đăng</p></article>`).join('');
-const F=[["ESTORIA có phải website của chủ đầu tư không?","Không. ESTORIA là trang thông tin của chuyên viên tư vấn độc lập. Mọi giá và chính sách được đối chiếu với văn bản của chủ đầu tư tại thời điểm giao dịch."],["Vì sao trên web không ghi giá từng căn?","Bảng hàng thay đổi hằng ngày. Để anh/chị nhận đúng giá và chính sách còn hiệu lực, chúng tôi gửi bảng giá và phương án thanh toán theo ngày cập nhật qua Zalo."],["Ký gửi có mất phí không?","Phí dịch vụ được thỏa thuận rõ bằng văn bản với chủ nhà trước khi giới thiệu khách."],["Khách ở nước ngoài có được tư vấn từ xa không?","Có. Chúng tôi hỗ trợ tư vấn qua Zalo, video call; điều kiện sở hữu và thủ tục ký kết từ xa được hướng dẫn theo quy định hiện hành."],["Có hỗ trợ cho thuê sau khi nhận nhà không?","Có. ESTORIA nhận ký gửi cho thuê và giới thiệu khách thuê cho các căn tại dự án chúng tôi theo dõi."]];
+const F=[["ESTORIA có phải website của chủ đầu tư không?","Không. ESTORIA là trang thông tin của chuyên viên tư vấn độc lập. Mọi giá và chính sách được đối chiếu với văn bản của chủ đầu tư tại thời điểm giao dịch."],["Vì sao trên web không ghi giá từng căn?","Bảng hàng thay đổi hằng ngày. Để anh/chị nhận đúng giá và chính sách còn hiệu lực, chúng tôi gửi bảng giá và phương án thanh toán theo ngày cập nhật qua Zalo."],["Ký gửi có mất phí không?","Phí dịch vụ được thỏa thuận rõ bằng văn bản với chủ nhà trước khi giới thiệu khách."],["Khách ở nước ngoài có được tư vấn từ xa không?","Có. Chúng tôi hỗ trợ tư vấn qua Zalo, video call; điều kiện sở hữu và thủ tục ký kết từ xa được hướng dẫn theo quy định hiện hành."],["ESTORIA có hỗ trợ tìm mua theo ngân sách không?","Có. ESTORIA tiếp nhận nhu cầu về ngân sách, vị trí, mục đích sử dụng và thời gian sở hữu để đề xuất lựa chọn phù hợp."],["Có hỗ trợ cho thuê sau khi nhận nhà không?","Có. ESTORIA nhận ký gửi cho thuê và giới thiệu khách thuê cho các căn tại dự án chúng tôi theo dõi."]];
 document.getElementById('faq').innerHTML=F.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
 const L={kg:["Mã căn (nếu có)","Giá mong muốn","Ví dụ: 8,5 tỷ"],ct:["Mã căn (nếu có)","Giá thuê mong muốn / tháng","Ví dụ: 25 triệu"],cm:["Khu vực quan tâm","Ngân sách dự kiến","Ví dụ: 6–8 tỷ"],cth:["Khu vực quan tâm","Ngân sách thuê / tháng","Ví dụ: 20 triệu"]};
 let cur='kg';
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));cur=b.dataset.t;const v=L[cur];document.getElementById('lb1').firstChild.textContent=v[0];document.getElementById('lb2').firstChild.textContent=v[1];document.getElementById('gia').placeholder=v[2];}));
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const ok=document.getElementById('ok');const ten=document.getElementById('ten').value.trim(),sdt=document.getElementById('sdt').value.trim();if(!ten||!/^[0-9+ .]{9,15}$/.test(sdt)){ok.style.display='block';ok.textContent='Anh/chị vui lòng nhập họ tên và số điện thoại hợp lệ.';return}ok.style.display='block';ok.textContent='Cảm ơn '+ten+'. (Demo) Thông tin chưa được gửi; bản thật sẽ chuyển ngay về đầu mối tư vấn và liên hệ lại qua Zalo '+sdt+'.';});
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const ok=document.getElementById('ok');const g=id=>(document.getElementById(id)?.value||'').trim();const ten=g('ten'),sdt=g('sdt');ok.style.display='block';if(!ten||!/^[0-9+ .]{9,15}$/.test(sdt)){ok.textContent='Anh/chị vui lòng nhập họ tên và số điện thoại hợp lệ.';return}if(!document.getElementById('dy').checked){ok.textContent='Anh/chị vui lòng đánh dấu đồng ý để ESTORIA liên hệ tư vấn.';return}const tab=document.querySelector('#f [role=tab][aria-selected=true]')?.textContent||'';const msg=`ESTORIA – ${tab}\nHọ tên: ${ten}\nSĐT/Zalo: ${sdt}\nDự án: ${g('da')}\nLoại sản phẩm: ${g('lsp')}\nMã căn: ${g('ma')}\nGiá: ${g('gia')}\nGhi chú: ${g('gc')}`;let cp=false;try{await navigator.clipboard.writeText(msg);cp=true}catch(_){}window.open('https://zalo.me/0815937937','_blank','noopener');ok.textContent=cp?'Đã sao chép nội dung. Zalo của ESTORIA đang mở, anh/chị dán (giữ ô chat → Dán) và bấm gửi.':'Zalo của ESTORIA đang mở. Anh/chị gửi giúp nội dung: '+msg.replace(/\n/g,' · ');});
 }
 </script>
 </body>
