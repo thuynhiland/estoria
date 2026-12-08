@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản đồ và hạ tầng bất động sản | ESTORIA</title>
+<meta name="description" content="Bản đồ và hạ tầng các khu vực Thủ Thiêm – Quận 2 cũ, Cần Giờ, Saigon Park – Eco Retreat, Hải Vân Bay, Blanca City: công trình, trạng thái, tác động đến dự án.">
+<meta property="og:title" content="Bản đồ và hạ tầng bất động sản | ESTORIA">
+<meta property="og:description" content="Tư vấn bất động sản cao cấp chọn lọc. Nhận ký gửi, cho thuê, chuyển nhượng.">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: điềm tĩnh, sang, tin cậy – như một cuốn catalogue bất động sản hàng hiệu
+   IDEA: mỗi dự án là một "chương" trong cuốn sách giá trị – ESTORIA = Estate + Story
+   PICTURE: cảnh hoàng hôn trên vịnh và đường chân trời thành phố, vẽ SVG lớp lớp
+   COLOUR/TYPE: navy sâu + vàng champagne + trắng kem; Playfair Display + Be Vietnam Pro
+   LAYOUT: hero toàn khung, thẻ dự án dạng lưới, khối ký gửi có tab, FAQ, footer pháp lý */
+:root{color-scheme:light dark;--bg:light-dark(#F7F4EC,#0A1626);--ink:light-dark(#14202E,#EFE9DC);--mute:light-dark(#5A6675,#A9B3BF);--navy:#0F2A44;--navy2:#163A5C;--gold:#C9A96A;--gold2:#DCC49A;--card:light-dark(#FFFFFF,#10233A);--line:light-dark(#E4DDCC,#1F3550);--sand:light-dark(#EFE9DC,#0D1D31);--navy2c:light-dark(#0F2A44,#DCC49A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.2;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4vw,46px)}h3{font-size:24px}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px "Be Vietnam Pro",sans-serif;text-decoration:none;border:1px solid var(--gold);cursor:pointer}
+.btn.gold{background:var(--gold);color:#0F2A44}.btn.ghost{background:transparent;color:#F7F4EC}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.demo{font-size:13px;color:var(--mute);margin-top:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style id="slogan">
+.eyebrow-g{display:inline-flex;align-items:center;gap:12px;font:600 12.5px/1 "Be Vietnam Pro",sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#E4CC92;margin-bottom:18px}
+.eyebrow-g::before{content:"";width:42px;height:1px;background:linear-gradient(90deg,transparent,#E4CC92)}
+.slogan{font-family:"Playfair Display",Georgia,serif;font-weight:600;color:#FBF7EE;text-shadow:0 2px 24px rgba(5,18,33,.45);letter-spacing:-.005em}
+.slogan em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#F6E3B0 0%,#D9B871 45%,#F1DCA4 70%,#C9A35E 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;padding-right:.08em}
+.logo span{color:#E4CC92!important;letter-spacing:.06em!important;font-style:italic;font-family:"Playfair Display",Georgia,serif!important;font-size:12.5px!important}
+</style>
+<style id="fx">
+.kb{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0;transform-origin:60% 40%;animation:kb 22s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
+.ab-hero::before{z-index:1}.ab-hero .wrap,.hero .in,.hero>.wrap{position:relative;z-index:2}
+.fx-in{opacity:0;transform:translateY(22px);animation:fxin .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes fxin{to{opacity:1;transform:none}}
+.slogan em{background-size:220% 100%!important;animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+article.pj,.card,.post,figure{transition:transform .35s ease,box-shadow .35s ease}
+article.pj:hover,.card:hover,.post:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(10,30,55,.18)}
+article.pj .img,figure{overflow:hidden}
+article.pj .img img,article.pj .img,figure img{transition:transform .8s ease}
+article.pj:hover .img img,figure:hover img{transform:scale(1.06)}
+h2{position:relative}
+.rv h2::after,h2.rv::after{content:"";display:block;width:0;height:2px;margin-top:14px;background:linear-gradient(90deg,#C9A96A,#F1DCA4);transition:width 1s .3s ease}
+.rv.on h2::after,h2.rv.on::after{width:64px}
+@media (prefers-reduced-motion:reduce){.kb,.slogan em,.fx-in{animation:none!important;opacity:1;transform:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ document.querySelectorAll('section.hero,section.ab-hero').forEach(function(h){
+  var bg=getComputedStyle(h).backgroundImage;
+  if(bg&&bg.indexOf('url(')>-1&&!h.querySelector('.kb')){var k=document.createElement('div');k.className='kb';k.setAttribute('aria-hidden','true');k.style.backgroundImage=bg;h.insertBefore(k,h.firstChild);h.style.backgroundImage='none';}
+  var box=h.querySelector('.in,.wrap');
+  if(box&&!red){Array.prototype.forEach.call(box.children,function(c,i){c.classList.add('fx-in');c.style.animationDelay=(0.12+i*0.14)+'s';});}
+ });
+ if(red||!('IntersectionObserver' in window))return;
+ var els=document.querySelectorAll('main section .wrap>h2, section.band .wrap>h2, article.pj, .card, .post, figure, .val, .step');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+ els.forEach(function(el,i){if(el.closest('.hero,.ab-hero,.fab'))return;el.classList.add('rv');el.style.transitionDelay=((i%3)*0.08)+'s';io.observe(el);});
+});
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Bản đồ và hạ tầng bất động sản", "url": "https://estoria.vn/ban-do-ha-tang.html", "inLanguage": "vi", "hasPart": [{"@type": "WebPage", "name": "Sala – Sarene và Savila", "url": "https://estoria.vn/du-an/sala-sarene-savila.html"}, {"@type": "WebPage", "name": "The Global City", "url": "https://estoria.vn/du-an/the-global-city.html"}, {"@type": "WebPage", "name": "Palm River – Palm City", "url": "https://estoria.vn/du-an/palm-river.html"}, {"@type": "WebPage", "name": "Eaton Park", "url": "https://estoria.vn/du-an/eaton-park.html"}, {"@type": "WebPage", "name": "Vinhomes Green Paradise Cần Giờ", "url": "https://estoria.vn/du-an/vinhomes-green-paradise-can-gio.html"}, {"@type": "WebPage", "name": "Vinhomes Saigon Park", "url": "https://estoria.vn/du-an/vinhomes-saigon-park.html"}, {"@type": "WebPage", "name": "Eco Retreat", "url": "https://estoria.vn/du-an/eco-retreat.html"}, {"@type": "WebPage", "name": "Vinhomes Hải Vân Bay", "url": "https://estoria.vn/du-an/vinhomes-hai-van-bay.html"}, {"@type": "WebPage", "name": "Blanca City", "url": "https://estoria.vn/du-an/blanca-city.html"}, {"@type": "WebPage", "name": "Charmora City Nha Trang", "url": "https://estoria.vn/du-an/charmora-city.html"}]}</script>
+<link rel="canonical" href="https://estoria.vn/ban-do-ha-tang.html">
+<meta property="og:url" content="https://estoria.vn/ban-do-ha-tang.html">
+<meta property="og:image" content="https://estoria.vn/img/saigon-park-phoi-canh-tong-the.jpg">
+<meta property="og:site_name" content="ESTORIA">
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(15,42,68,.94);backdrop-filter:blur(8px);color:#F7F4EC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font:700 26px/1 "Playfair Display",serif;letter-spacing:.18em;color:var(--gold2)}
+.logo span{font-size:11px;color:#C8D2DE;display:block;letter-spacing:.04em}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:10px 12px;border-radius:8px;font-size:14px;text-decoration:none;color:#E6EBF1}
+nav a:hover{background:rgba(255,255,255,.08);color:var(--gold2)}
+.hot{font-weight:600;color:var(--gold2);text-decoration:none;white-space:nowrap}
+@media(max-width:860px){nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}nav a{flex:none}}
+</style>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="index.html" aria-label="ESTORIA trang chủ">
+   <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 14v23H3V14z" fill="none" stroke="#DCC49A" stroke-width="2"/><path d="M12 37V22h16v15M20 22v15" stroke="#DCC49A" stroke-width="2" fill="none"/><circle cx="20" cy="14" r="2.5" fill="#DCC49A"/></svg>
+   <div><b>ESTORIA</b><span>Bất động sản và câu chuyện giá trị</span></div>
+  </a>
+  <nav aria-label="Menu chính">
+   <a href="index.html">Trang chủ</a><a href="gioi-thieu.html" >Giới thiệu</a><a href="index.html#du-an">Dự án</a><a href="ban-do-ha-tang.html">Bản đồ</a><a href="index.html#ky-gui">Ký gửi – Cho thuê – Chuyển nhượng</a><a href="tin-tuc/index.html">Tin tức</a><a href="#lien-he">Liên hệ</a>
+  </nav>
+  <a class="hot" href="tel:0815937937">☎ 0815 937 937</a>
+ </div>
+</header>
+<style>
+.ab-hero{position:relative;color:#F7F4EC;background:#0F2A44 url(img/saigon-park-phoi-canh-tong-the.jpg) center/cover no-repeat;padding:clamp(44px,6vw,84px) max(5vw,16px) clamp(40px,6vw,72px)}
+.ab-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,26,44,.92) 0%,rgba(8,26,44,.7) 55%,rgba(8,26,44,.35) 100%)}
+.ab-hero .wrap{position:relative}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.ab-hero h1{font-size:clamp(40px,6vw,72px);margin:14px 0 18px;max-width:16ch}
+.ab-hero p{max-width:60ch;color:#DDE4EC;font-size:17px;margin:0}
+.name{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:center}
+.word{font:600 clamp(48px,7vw,92px)/1 "Playfair Display",serif;letter-spacing:.12em;color:var(--navy2c)}
+.word small{display:block;font:500 15px "Be Vietnam Pro",sans-serif;letter-spacing:.04em;color:var(--mute);margin-top:14px}
+.word em{font-style:normal;color:var(--gold)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{color:var(--navy2c);margin-bottom:8px}
+.card p,.card li{color:var(--mute);font-size:15px;margin:0}
+.card ul{margin:10px 0 0;padding-left:18px;display:grid;gap:6px}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--navy);display:grid;place-items:center;margin-bottom:16px;color:var(--gold2);font:600 22px "Playfair Display",serif}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:32px}
+.step{border-top:2px solid var(--gold);padding-top:16px}
+.step::before{counter-increment:s;content:"0" counter(s);font:600 30px/1 "Playfair Display",serif;color:var(--gold)}
+.step h3{font-size:21px;margin:10px 0 6px;color:var(--navy2c)}
+.step p{color:var(--mute);font-size:14.5px;margin:0}
+.promise{background:var(--navy);color:#E6EBF1}
+.promise h2{color:var(--gold2)}
+.promise .grid4 .card{background:rgba(255,255,255,.04);border-color:#1F3550}
+.promise .card h3{color:#F7F4EC}.promise .card p{color:#B9C4D1}
+.cta{text-align:center}
+.cta p{margin:12px auto 26px;max-width:56ch;color:var(--mute)}
+.cta .btn.ghost{color:var(--navy2c)}
+@media(max-width:980px){.grid4,.steps{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.name{grid-template-columns:1fr}}
+@media(max-width:560px){.grid4,.steps{grid-template-columns:1fr}}
+</style>
+
+<style>
+.bd-hero{background:linear-gradient(160deg,#0B2038,#163A5C 60%,#2A5578);color:#F7F4EC;padding:clamp(40px,7vw,90px) 0}
+.bd-hero h1{font-size:clamp(34px,5vw,58px);max-width:18ch}.bd-hero p{max-width:60ch;color:#D9E0E8;font-size:17px}
+.bd-hero .tagl{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:#E9CF94;font-size:clamp(19px,2.2vw,24px);margin:14px 0 6px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.legend span{font-size:13px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.08)}
+.areas{display:grid;gap:26px;margin-top:26px}
+.area{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--card,#fff);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.aimg{position:relative;min-height:240px;background:#163A5C center/cover}.aimg.noimg{background:linear-gradient(150deg,#163A5C,#2A5578)}
+.badge{position:absolute;left:12px;top:12px;background:rgba(11,32,56,.82);color:#E9CF94;font-size:12px;padding:5px 11px;border-radius:999px}
+.abody{padding:22px 26px}.abody small{color:var(--gold);font-weight:600}.abody h3{font-size:26px;margin:4px 0 8px}.abody p{color:var(--mute)}
+.acols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px;font-size:15px}.acols ul{margin:6px 0 0;padding-left:18px}.acols a{color:var(--navy2c,#163A5C)}
+.num{font:600 22px "Playfair Display",serif;color:var(--navy2c,#163A5C);margin:4px 0}
+.flt{font-weight:600;text-decoration:none;color:var(--gold)!important}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tools button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:500 14px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--navy,#0F2A44);color:#F7F4EC;border-color:var(--navy,#0F2A44)}
+.st{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}.st.ok{background:#E3F1E7;color:#1F6B3A}.st.bd{background:#FFF1D6;color:#8A5A00}.st.pl{background:#E8EDF5;color:#33507A}
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.method .card{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#fff}
+@media(max-width:860px){.area{grid-template-columns:1fr}.aimg{min-height:190px}.method{grid-template-columns:1fr}}
+table.stack{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}table.stack th{background:var(--navy,#0F2A44);color:#E9CF94;font-weight:600;text-align:left;padding:12px 14px}table.stack td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}table.stack small{color:var(--mute)}
+@media(max-width:520px){.acols{grid-template-columns:1fr}}
+@media(max-width:700px){table.stack{font-size:14px}table.stack thead{display:none}table.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}table.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:7.5em}table.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;font-weight:600;color:var(--mute)}}
+</style>
+<section class="bd-hero"><div class="wrap">
+<div class="eyebrow">Bản đồ &amp; Hạ tầng</div>
+<h1>Hiểu vị trí – Thấy rõ giá trị</h1>
+<p class="tagl">Mỗi con đường mới mở ra một nhịp sống mới.</p>
+<p>ESTORIA tổng hợp các công trình hạ tầng quanh những khu vực đang được quan tâm, ghi rõ trạng thái và nguồn, để anh/chị hiểu mỗi dự án đang đứng ở đâu trên bản đồ phát triển của thành phố.</p>
+<div class="legend"><span><span class="st ok">Đang khai thác</span></span><span><span class="st bd">Đang thi công</span></span><span><span class="st pl">Theo quy hoạch</span></span></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Năm khu vực trọng điểm</h2>
+<p class="lead">Bản đồ tương tác từng khu vực đang được hoàn thiện với tọa độ và tuyến đường theo nguồn chính thức. Trong lúc chờ, anh/chị có thể xem danh mục hạ tầng và trang chi tiết từng dự án.</p>
+<div class="areas"><article class="area" id="thu-thiem-quan-2"><div class="aimg" style="background-image:url(img/the-global-city-toan-canh.jpg)"><span class="badge">Bản đồ tương tác · đang hoàn thiện dữ liệu</span></div>
+<div class="abody"><small>Trung tâm mới phía Đông TP.HCM</small><h3>Thủ Thiêm – Quận 2 cũ</h3><p>Khu vực hội tụ các đô thị cao cấp quanh trục Mai Chí Thọ, Song Hành và bán đảo Thủ Thiêm, nơi giá trị gắn liền với khả năng kết nối trung tâm hiện hữu.</p>
+<div class="acols"><div><b>Dự án trong khu vực</b><ul><li><a href="du-an/sala-sarene-savila.html">Sala – Sarene và Savila</a></li><li><a href="du-an/the-global-city.html">The Global City</a></li><li><a href="du-an/palm-river.html">Palm River – Palm City</a></li><li><a href="du-an/eaton-park.html">Eaton Park</a></li></ul></div><div><b>Hạ tầng đang theo dõi</b><p class="num">15 công trình</p><a href="#ha-tang" data-area="thu-thiem-quan-2" class="flt">Xem danh mục →</a></div></div></div></article><article class="area" id="can-gio"><div class="aimg" style="background-image:url(img/can-gio-toan-canh-hoang-hon.jpg)"><span class="badge">Bản đồ tương tác · đang hoàn thiện dữ liệu</span></div>
+<div class="abody"><small>Đô thị biển phía Nam thành phố</small><h3>Vinhomes Green Paradise Cần Giờ</h3><p>Hành trình từ trung tâm ra biển Cần Giờ đang thay đổi cùng cầu Cần Giờ, đường sắt tốc độ cao và các trục kết nối mới.</p>
+<div class="acols"><div><b>Dự án trong khu vực</b><ul><li><a href="du-an/vinhomes-green-paradise-can-gio.html">Vinhomes Green Paradise Cần Giờ</a></li></ul></div><div><b>Hạ tầng đang theo dõi</b><p class="num">4 công trình</p><a href="#ha-tang" data-area="can-gio" class="flt">Xem danh mục →</a></div></div></div></article><article class="area" id="tay-bac-tay-nam"><div class="aimg" style="background-image:url(img/eco-retreat-phoi-canh.jpg)"><span class="badge">Bản đồ tương tác · đang hoàn thiện dữ liệu</span></div>
+<div class="abody"><small>Cửa ngõ Tây Bắc và Tây Nam</small><h3>Saigon Park – Eco Retreat</h3><p>Hai đô thị ở hai cửa ngõ của TP.HCM, cùng hưởng lợi từ Vành đai 3, các tuyến cao tốc và quá trình mở rộng không gian đô thị.</p>
+<div class="acols"><div><b>Dự án trong khu vực</b><ul><li><a href="du-an/vinhomes-saigon-park.html">Vinhomes Saigon Park</a></li><li><a href="du-an/eco-retreat.html">Eco Retreat</a></li></ul></div><div><b>Hạ tầng đang theo dõi</b><p class="num">6 công trình</p><a href="#ha-tang" data-area="tay-bac-tay-nam" class="flt">Xem danh mục →</a></div></div></div></article><article class="area" id="hai-van-bay"><div class="aimg" style="background-image:url(img/hvb-tong-the-du-an.jpg)"><span class="badge">Bản đồ tương tác · đang hoàn thiện dữ liệu</span></div>
+<div class="abody"><small>Giữa núi Hải Vân và vịnh biển</small><h3>Hải Vân Bay – Đà Nẵng</h3><p>Vị trí phía Tây Bắc Đà Nẵng, kết nối sân bay, trung tâm thành phố, Huế và Hội An, cùng các công trình hạ tầng đang được quy hoạch.</p>
+<div class="acols"><div><b>Dự án trong khu vực</b><ul><li><a href="du-an/vinhomes-hai-van-bay.html">Vinhomes Hải Vân Bay</a></li></ul></div><div><b>Hạ tầng đang theo dõi</b><p class="num">4 công trình</p><a href="#ha-tang" data-area="hai-van-bay" class="flt">Xem danh mục →</a></div></div></div></article><article class="area" id="do-thi-bien"><div class="aimg" style="background-image:url(img/blanca-city-toan-canh.jpg)"><span class="badge">Bản đồ tương tác · đang hoàn thiện dữ liệu</span></div>
+<div class="abody"><small>Đô thị biển trong không gian TP.HCM mới</small><h3>Blanca City – Vũng Tàu</h3><p>Vũng Tàu gần hơn với trung tâm và sân bay Long Thành khi các trục cao tốc hoàn thiện; kèm Charmora City Nha Trang cho khách quan tâm đô thị biển.</p>
+<div class="acols"><div><b>Dự án trong khu vực</b><ul><li><a href="du-an/blanca-city.html">Blanca City</a></li><li><a href="du-an/charmora-city.html">Charmora City Nha Trang</a></li></ul></div><div><b>Hạ tầng đang theo dõi</b><p class="num">6 công trình</p><a href="#ha-tang" data-area="do-thi-bien" class="flt">Xem danh mục →</a></div></div></div></article></div>
+</div></section>
+
+<section class="band" id="ha-tang" style="background:#EFEBE1"><div class="wrap">
+<h2>Danh mục công trình hạ tầng</h2>
+<p class="lead">Các công trình liên quan trực tiếp đến dự án ESTORIA đang tư vấn. Trạng thái theo báo chí chính thống và văn bản công bố; ngày cập nhật theo trang dự án tương ứng.</p>
+<div class="tools" role="group" aria-label="Lọc theo khu vực"><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="thu-thiem-quan-2" aria-pressed="false">Thủ Thiêm – Quận 2 cũ</button><button data-f="can-gio" aria-pressed="false">Vinhomes Green Paradise Cần Giờ</button><button data-f="tay-bac-tay-nam" aria-pressed="false">Saigon Park – Eco Retreat</button><button data-f="hai-van-bay" aria-pressed="false">Hải Vân Bay – Đà Nẵng</button><button data-f="do-thi-bien" aria-pressed="false">Blanca City – Vũng Tàu</button></div>
+<div class="tools" role="group" aria-label="Lọc theo trạng thái"><button data-s="all" aria-pressed="true">Mọi trạng thái</button><button data-s="run" aria-pressed="false">Đang khai thác</button><button data-s="build" aria-pressed="false">Đang thi công</button><button data-s="plan" aria-pressed="false">Theo quy hoạch</button></div>
+<table class="stack"><thead><tr><th>Công trình</th><th>Trạng thái</th><th>Ghi chú tiến độ</th><th>Dự án liên quan</th><th>Cập nhật</th></tr></thead><tbody id="inf"></tbody></table>
+<p class="note">Không suy đoán mốc hoàn thành khi chưa có công bố chính thức. Thông tin quy hoạch có thể điều chỉnh theo quyết định của cơ quan có thẩm quyền.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Cách ESTORIA cập nhật bản đồ</h2>
+<div class="method"><div class="card"><h3>Có nguồn</h3><p>Mỗi công trình ghi nguồn từ cơ quan nhà nước, chủ đầu tư hoặc báo chí uy tín, kèm ngày kiểm tra gần nhất.</p></div>
+<div class="card"><h3>Đúng trạng thái</h3><p>Phân biệt rõ công trình đang khai thác, đang thi công và theo quy hoạch; không vẽ tuyến khi chưa có căn cứ.</p></div>
+<div class="card"><h3>Gắn với dự án</h3><p>Mỗi thay đổi quan trọng được cập nhật đồng thời trên bản đồ, trang dự án và bài phân tích liên quan.</p></div></div>
+</div></section>
+
+<section class="band cta" style="text-align:center"><div class="wrap">
+<h2>Cần hiểu rõ một vị trí cụ thể?</h2>
+<p style="margin:12px auto 22px;max-width:56ch;color:var(--mute)">ESTORIA gửi anh/chị bản đồ kết nối, tiến độ hạ tầng và phân tích tác động đến từng dự án, phân khu anh/chị đang quan tâm.</p>
+<a class="btn gold" href="index.html#ky-gui">Nhận tư vấn vị trí và hạ tầng</a> <a class="btn ghost" href="https://zalo.me/0815937937" target="_blank" rel="noopener">Nhắn Zalo 0815 937 937</a>
+</div></section>
+<script>
+const R=[{"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Cầu Ba Son (cầu Thủ Thiêm 2)", "s": "run", "m": "Kết nối trực tiếp Thủ Thiêm với Quận 1", "p": "Sala – Sarene và Savila", "u": "du-an/sala-sarene-savila.html", "dt": "05/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Hầm Thủ Thiêm, cầu Thủ Thiêm", "s": "run", "m": "Đang vận hành", "p": "Sala – Sarene và Savila", "u": "du-an/sala-sarene-savila.html", "dt": "05/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Đại lộ Mai Chí Thọ, đường Nguyễn Cơ Thạch", "s": "run", "m": "Trục giao thông chính của khu vực", "p": "Sala – Sarene và Savila", "u": "du-an/sala-sarene-savila.html", "dt": "05/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Metro số 2", "s": "plan", "m": "Theo quy hoạch có ga gần Bắc Sala; tiến độ theo công bố của thành phố", "p": "Sala – Sarene và Savila", "u": "du-an/sala-sarene-savila.html", "dt": "05/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Đường Đỗ Xuân Hợp", "s": "run", "m": "Trục tiếp cận chính", "p": "The Global City", "u": "du-an/the-global-city.html", "dt": "05/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Cao tốc TP.HCM – Long Thành – Dầu Giây", "s": "run", "m": "Tiếp giáp phía Nam qua đường song hành", "p": "The Global City", "u": "du-an/the-global-city.html", "dt": "05/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Vành đai 2, Vành đai 3 khu vực phía Đông", "s": "build", "m": "Theo tiến độ công bố của thành phố", "p": "The Global City", "u": "du-an/the-global-city.html", "dt": "05/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Đại lộ Mai Chí Thọ", "s": "run", "m": "Kết nối Thủ Thiêm và trung tâm thành phố", "p": "Palm River – Palm City", "u": "du-an/palm-river.html", "dt": "07/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Cao tốc TP.HCM – Long Thành – Dầu Giây", "s": "run", "m": "Kết nối sân bay Long Thành và các tỉnh phía Đông", "p": "Palm River – Palm City", "u": "du-an/palm-river.html", "dt": "07/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Nút giao An Phú", "s": "build", "m": "Hoàn thiện theo tiến độ công bố của thành phố", "p": "Palm River – Palm City", "u": "du-an/palm-river.html", "dt": "07/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Metro Thủ Thiêm – Long Thành", "s": "plan", "m": "Theo quy hoạch", "p": "Palm River – Palm City", "u": "du-an/palm-river.html", "dt": "07/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Đại lộ Mai Chí Thọ", "s": "run", "m": "Mặt tiền dự án, kết nối Thủ Thiêm và trung tâm", "p": "Eaton Park", "u": "du-an/eaton-park.html", "dt": "07/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Metro số 1 – ga Rạch Chiếc", "s": "run", "m": "Tuyến Bến Thành – Suối Tiên đã vận hành", "p": "Eaton Park", "u": "du-an/eaton-park.html", "dt": "07/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Cao tốc TP.HCM – Long Thành – Dầu Giây", "s": "run", "m": "Kết nối phía Đông", "p": "Eaton Park", "u": "du-an/eaton-park.html", "dt": "07/12/2026"}, {"a": "thu-thiem-quan-2", "an": "Thủ Thiêm – Quận 2 cũ", "n": "Nút giao An Phú", "s": "build", "m": "Hoàn thiện theo tiến độ công bố", "p": "Eaton Park", "u": "du-an/eaton-park.html", "dt": "07/12/2026"}, {"a": "can-gio", "an": "Vinhomes Green Paradise Cần Giờ", "n": "Đường sắt tốc độ cao Bến Thành – Cần Giờ (khoảng 54 km)", "s": "build", "m": "Mở rộng thi công từ 30/10/2026; mục tiêu chạy thử quý IV/2028, vận hành thương mại năm 2029", "p": "Vinhomes Green Paradise Cần Giờ", "u": "du-an/vinhomes-green-paradise-can-gio.html", "dt": "05/12/2026"}, {"a": "can-gio", "an": "Vinhomes Green Paradise Cần Giờ", "n": "Cầu Cần Giờ (khoảng 6,3 km, thay phà Bình Khánh)", "s": "build", "m": "Động thổ 15/01/2026; dự kiến hợp long cuối 2028, khai thác năm 2029", "p": "Vinhomes Green Paradise Cần Giờ", "u": "du-an/vinhomes-green-paradise-can-gio.html", "dt": "05/12/2026"}, {"a": "can-gio", "an": "Vinhomes Green Paradise Cần Giờ", "n": "Cầu Phước Khánh – cao tốc Bến Lức – Long Thành", "s": "run", "m": "Đã thông xe", "p": "Vinhomes Green Paradise Cần Giờ", "u": "du-an/vinhomes-green-paradise-can-gio.html", "dt": "05/12/2026"}, {"a": "can-gio", "an": "Vinhomes Green Paradise Cần Giờ", "n": "Nút giao đường Rừng Sác", "s": "build", "m": "Hoàn thành gác nhịp dầm thứ hai (ghi nhận 02/12/2026)", "p": "Vinhomes Green Paradise Cần Giờ", "u": "du-an/vinhomes-green-paradise-can-gio.html", "dt": "05/12/2026"}, {"a": "tay-bac-tay-nam", "an": "Saigon Park – Eco Retreat", "n": "Vành đai 3 TP.HCM – đoạn Củ Chi, Hóc Môn, Bình Chánh", "s": "build", "m": "Mục tiêu thông xe năm 2026 theo kế hoạch TP.HCM", "p": "Vinhomes Saigon Park", "u": "du-an/vinhomes-saigon-park.html", "dt": "05/12/2026"}, {"a": "tay-bac-tay-nam", "an": "Saigon Park – Eco Retreat", "n": "Nâng cấp, mở rộng Quốc lộ 22", "s": "plan", "m": "TP.HCM dự kiến khởi công trong quý IV/2026", "p": "Vinhomes Saigon Park", "u": "du-an/vinhomes-saigon-park.html", "dt": "05/12/2026"}, {"a": "tay-bac-tay-nam", "an": "Saigon Park – Eco Retreat", "n": "Quốc lộ 22 hiện hữu", "s": "run", "m": "Trục kết nối chính về trung tâm và Tây Ninh", "p": "Vinhomes Saigon Park", "u": "du-an/vinhomes-saigon-park.html", "dt": "05/12/2026"}, {"a": "tay-bac-tay-nam", "an": "Saigon Park – Eco Retreat", "n": "Cao tốc TP.HCM – Trung Lương", "s": "run", "m": "Trục kết nối chính về TP.HCM", "p": "Eco Retreat", "u": "du-an/eco-retreat.html", "dt": "08/12/2026"}, {"a": "tay-bac-tay-nam", "an": "Saigon Park – Eco Retreat", "n": "Cao tốc Bến Lức – Long Thành", "s": "build", "m": "Đang hoàn thiện các đoạn còn lại theo công bố", "p": "Eco Retreat", "u": "du-an/eco-retreat.html", "dt": "08/12/2026"}, {"a": "tay-bac-tay-nam", "an": "Saigon Park – Eco Retreat", "n": "Vành đai 3 TP.HCM", "s": "build", "m": "Theo tiến độ công bố", "p": "Eco Retreat", "u": "du-an/eco-retreat.html", "dt": "08/12/2026"}, {"a": "hai-van-bay", "an": "Hải Vân Bay – Đà Nẵng", "n": "Trung tâm Đà Nẵng", "s": "run", "m": "Khoảng 10–15 phút di chuyển theo chủ đầu tư", "p": "Vinhomes Hải Vân Bay", "u": "du-an/vinhomes-hai-van-bay.html", "dt": "07/12/2026"}, {"a": "hai-van-bay", "an": "Hải Vân Bay – Đà Nẵng", "n": "Sân bay quốc tế Đà Nẵng", "s": "run", "m": "Khoảng 20 phút", "p": "Vinhomes Hải Vân Bay", "u": "du-an/vinhomes-hai-van-bay.html", "dt": "07/12/2026"}, {"a": "hai-van-bay", "an": "Hải Vân Bay – Đà Nẵng", "n": "Huế, Hội An", "s": "run", "m": "Khoảng 45–50 phút", "p": "Vinhomes Hải Vân Bay", "u": "du-an/vinhomes-hai-van-bay.html", "dt": "07/12/2026"}, {"a": "hai-van-bay", "an": "Hải Vân Bay – Đà Nẵng", "n": "Ga đường sắt tốc độ cao Bắc – Nam tại phường Hải Vân", "s": "plan", "m": "Theo quy hoạch, chưa khởi công", "p": "Vinhomes Hải Vân Bay", "u": "du-an/vinhomes-hai-van-bay.html", "dt": "07/12/2026"}, {"a": "do-thi-bien", "an": "Blanca City – Vũng Tàu", "n": "Đường 3 Tháng 2", "s": "run", "m": "Trục ven biển, mặt tiền dự án", "p": "Blanca City", "u": "du-an/blanca-city.html", "dt": "05/12/2026"}, {"a": "do-thi-bien", "an": "Blanca City – Vũng Tàu", "n": "Cao tốc Biên Hòa – Vũng Tàu", "s": "build", "m": "Theo tiến độ công bố", "p": "Blanca City", "u": "du-an/blanca-city.html", "dt": "05/12/2026"}, {"a": "do-thi-bien", "an": "Blanca City – Vũng Tàu", "n": "Quốc lộ 51", "s": "run", "m": "Trục kết nối hiện hữu", "p": "Blanca City", "u": "du-an/blanca-city.html", "dt": "05/12/2026"}, {"a": "do-thi-bien", "an": "Blanca City – Vũng Tàu", "n": "Khu đô thị – trung tâm hành chính mới tỉnh Khánh Hòa", "s": "plan", "m": "Quy hoạch khoảng 642 ha tại phường Nam Nha Trang, đang triển khai theo đồ án", "p": "Charmora City Nha Trang", "u": "du-an/charmora-city.html", "dt": "08/12/2026"}, {"a": "do-thi-bien", "an": "Blanca City – Vũng Tàu", "n": "Sân bay quốc tế Cam Ranh", "s": "run", "m": "Đang khai thác; dự án nằm trên hướng di chuyển từ sân bay vào Nha Trang", "p": "Charmora City Nha Trang", "u": "du-an/charmora-city.html", "dt": "08/12/2026"}, {"a": "do-thi-bien", "an": "Blanca City – Vũng Tàu", "n": "Trung tâm Nha Trang và bãi biển Trần Phú", "s": "run", "m": "Kết nối qua các trục đường hiện hữu phía Nam thành phố", "p": "Charmora City Nha Trang", "u": "du-an/charmora-city.html", "dt": "08/12/2026"}];const L={run:['ok','Đang khai thác'],build:['bd','Đang thi công'],plan:['pl','Theo quy hoạch']};
+const es=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+let fa='all',fs='all';
+function draw(){document.getElementById('inf').innerHTML=R.filter(r=>(fa==='all'||r.a===fa)&&(fs==='all'||r.s===fs)).map(r=>`<tr><td data-l="Công trình"><b>${es(r.n)}</b><br><small>${es(r.an)}</small></td><td data-l="Trạng thái"><span class="st ${L[r.s][0]}">${L[r.s][1]}</span></td><td data-l="Ghi chú">${es(r.m)}</td><td data-l="Dự án"><a href="${r.u}">${es(r.p)}</a></td><td data-l="Cập nhật">${es(r.dt)}</td></tr>`).join('')||'<tr><td colspan="5">Chưa có công trình phù hợp bộ lọc.</td></tr>'}
+function setp(sel,attr,v){document.querySelectorAll(sel).forEach(b=>b.setAttribute('aria-pressed',b.getAttribute(attr)===v))}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fa=b.dataset.f;setp('[data-f]','data-f',fa);draw()});
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{fs=b.dataset.s;setp('[data-s]','data-s',fs);draw()});
+document.querySelectorAll('.flt').forEach(a=>a.addEventListener('click',()=>{fa=a.dataset.area;setp('[data-f]','data-f',fa);draw()}));
+draw();
+</script>
+<footer class="band" id="lien-he">
+ <div class="wrap">
+  <div class="cols">
+   <div>
+    <div class="logo"><b style="font:700 28px 'Playfair Display',serif;letter-spacing:.18em;color:#DCC49A">ESTORIA</b></div>
+    <p>Bất động sản và câu chuyện giá trị. Tư vấn bất động sản cao cấp chọn lọc tại TP.HCM.</p>
+    <p style="font-size:18px;color:#F7F4EC;margin:0">Hotline / Zalo: <b><a href="tel:0815937937">0815 937 937</a></b></p>
+   </div>
+   <div><h3>Dự án</h3><ul><li><a href="du-an/vinhomes-green-paradise-can-gio.html">Vinhomes Green Paradise Cần Giờ</a></li><li><a href="du-an/vinhomes-saigon-park.html">Vinhomes Saigon Park</a></li><li><a href="du-an/vinhomes-hai-van-bay.html">Vinhomes Hải Vân Bay</a></li><li><a href="du-an/sala-sarene-savila.html">Sala – Sarene và Savila</a></li><li><a href="du-an/the-global-city.html">The Global City</a></li><li><a href="du-an/eco-retreat.html">Eco Retreat</a></li><li><a href="du-an/blanca-city.html">Blanca City</a></li><li><a href="du-an/charmora-city.html">Charmora City Nha Trang</a></li><li><a href="du-an/palm-river.html">Palm River – Palm City</a></li><li><a href="du-an/eaton-park.html">Eaton Park</a></li></ul></div>
+   <div><h3>Dịch vụ</h3><ul><li><a href="index.html#ky-gui">Ký gửi bán</a></li><li><a href="index.html#ky-gui">Ký gửi cho thuê</a></li><li><a href="index.html#cho-thue">Căn chuyển nhượng</a></li><li><a href="tin-tuc/index.html">Góc tư vấn</a></li></ul></div>
+  </div>
+  <p class="legal">ESTORIA là trang thông tin của chuyên viên tư vấn bất động sản độc lập, không phải website chính thức của chủ đầu tư. Tên dự án và thương hiệu thuộc về chủ sở hữu tương ứng. Thông tin, hình ảnh mang tính tham khảo; giá, chính sách bán hàng và tiến độ theo văn bản của chủ đầu tư tại thời điểm giao dịch. © 2026 ESTORIA.</p>
+ </div>
+</footer>
+<!--FAB-->
+<style>
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fab a{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 14px "Be Vietnam Pro",system-ui,sans-serif}
+.fab .lbl{background:#fff;color:#0F2A44;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);white-space:nowrap}
+.fab .dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);color:#fff}
+.fab .zl .dot{background:#0068FF;font:700 15px/1 Arial,sans-serif;letter-spacing:.02em;animation:fabp 2.4s infinite}
+.fab .ph .dot{background:#C9A96A;color:#0F2A44}
+@keyframes fabp{0%{box-shadow:0 0 0 0 rgba(0,104,255,.5)}70%{box-shadow:0 0 0 14px rgba(0,104,255,0)}100%{box-shadow:0 0 0 0 rgba(0,104,255,0)}}
+@media(max-width:600px){.fab .lbl{display:none}.fab .dot{width:52px;height:52px}}
+@media (prefers-reduced-motion:reduce){.fab .zl .dot{animation:none}}
+@media(max-width:860px){.top .hot{display:none}.top .wrap{padding-top:10px;padding-bottom:6px}}
+</style>
+<div class="fab" aria-label="Liên hệ nhanh">
+ <a class="zl" href="https://zalo.me/0815937937" target="_blank" rel="noopener" aria-label="Nhắn Zalo 0815 937 937"><span class="lbl">Nhắn Zalo tư vấn</span><span class="dot">Zalo</span></a>
+ <a class="ph" href="tel:0815937937" aria-label="Gọi 0815 937 937"><span class="lbl">0815 937 937</span><span class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span></a>
+</div>
+<!--/FAB-->
+</body>
+</html>
