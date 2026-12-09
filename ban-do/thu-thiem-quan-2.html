@@ -143,7 +143,7 @@ nav a:hover{background:rgba(255,255,255,.08);color:var(--gold2)}
 </style>
 
 <style>
-.bd-hero{background:linear-gradient(160deg,#0B2038,#163A5C 60%,#2A5578);color:#F7F4EC;padding:clamp(40px,7vw,90px) 0}
+.bd-hero{background:linear-gradient(160deg,#0B2038,#163A5C 60%,#2A5578);background-size:cover;background-position:center;color:#F7F4EC;padding:clamp(56px,9vw,120px) 0}.bd-hero h1,.bd-hero p{text-shadow:0 2px 12px rgba(0,0,0,.55)}
 .bd-hero h1{font-size:clamp(34px,5vw,58px);max-width:18ch}.bd-hero p{max-width:60ch;color:#D9E0E8;font-size:17px}
 .bd-hero .tagl{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:#E9CF94;font-size:clamp(19px,2.2vw,24px);margin:14px 0 6px}
 .legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.legend span{font-size:13px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.08)}
@@ -173,7 +173,7 @@ table.stack{width:100%;border-collapse:collapse;font-size:15px;background:#fff;b
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:10px}details summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;color:var(--mute)}
 @media(max-width:860px){.pcs{grid-template-columns:repeat(2,1fr)}}
 </style>
-<section class="bd-hero"><div class="wrap">
+<section class="bd-hero" style="background-image:linear-gradient(90deg,rgba(11,32,56,.92),rgba(11,32,56,.62) 60%,rgba(11,32,56,.35)),url(../img/the-global-city-toan-canh.jpg)"><div class="wrap">
 <div class="crumb" style="font-size:13px;opacity:.8;margin-bottom:10px"><a href="../index.html" style="color:inherit">Trang chủ</a> › <a href="../ban-do-ha-tang.html" style="color:inherit">Bản đồ &amp; Hạ tầng</a> › Thủ Thiêm – Quận 2 cũ</div>
 <div class="eyebrow">Bản đồ khu vực</div>
 <h1>Bản đồ bất động sản Thủ Thiêm – Quận 2</h1>
@@ -183,8 +183,15 @@ details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 
 <section class="band"><div class="wrap">
 <h2>Bản đồ khu vực</h2>
-<div class="mapbox"><iframe title="Bản đồ khu vực Thủ Thiêm – Quận 2 cũ (OpenStreetMap)" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=106.695%2C10.755%2C106.805%2C10.825&amp;layer=mapnik"></iframe></div>
-<p class="mapnote">Nền bản đồ © OpenStreetMap contributors. Vị trí từng dự án và hướng tuyến công trình sẽ được đánh dấu khi có tọa độ từ nguồn chính thức; ESTORIA không tự ước lượng vị trí hay vẽ tuyến quy hoạch.</p>
+<div class="mapbox"><div id="ttmap" style="height:clamp(340px,52vw,540px)"></div></div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>(function(){var m=L.map('ttmap',{scrollWheelZoom:false}).setView([10.789,106.74],14);L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png',{maxZoom:19,subdomains:'abc',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, nền <a href="https://www.hotosm.org/">HOT</a> / OSM France'}).addTo(m);
+function pin(c){return L.divIcon({className:'',html:'<div style="width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:'+c+';border:3px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.35)"></div>',iconSize:[28,28],iconAnchor:[14,28],popupAnchor:[0,-26]})}
+function ic(t,c){return L.divIcon({className:'',html:'<div style="width:22px;height:22px;border-radius:'+(t=='M'?'50%':'6px')+';background:'+c+';color:#fff;font:700 11px/18px sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)">'+t+'</div>',iconSize:[22,22],iconAnchor:[11,11]})}
+[["Khu đô thị Sala",10.77186,106.72478,"#AD4848","../du-an/sala-sarene-savila.html"],["The Global City",10.80239,106.77379,"#8761AE","../du-an/the-global-city.html"]].forEach(function(p){L.marker([p[1],p[2]],{icon:pin(p[3])}).addTo(m).bindPopup('<b style="font-size:15px">'+p[0]+'</b><br><a href="'+p[4]+'">Xem dự án →</a>')});
+[["Cầu Ba Son",10.78041,106.70851,"C","#4A5562"],["Cầu Thủ Thiêm",10.78479,106.71902,"C","#4A5562"],["Hầm Thủ Thiêm",10.76837,106.70284,"C","#4A5562"],["Nút giao An Phú",10.79095,106.75141,"N","#9A6A12"],["Ga Ba Son – Metro số 1",10.78181,106.7082,"M","#1B6FB5"],["Ga Tân Cảng – Metro số 1",10.79859,106.72324,"M","#1B6FB5"],["Ga Thảo Điền – Metro số 1",10.8005,106.73365,"M","#1B6FB5"],["Ga An Phú – Metro số 1",10.80214,106.74219,"M","#1B6FB5"],["Ga Rạch Chiếc – Metro số 1",10.80854,106.75526,"M","#1B6FB5"]].forEach(function(f){L.marker([f[1],f[2]],{icon:ic(f[3],f[4])}).addTo(m).bindPopup(f[0])});})();</script>
+<p class="mapnote">Vị trí dự án, cầu, hầm, nút giao và ga Metro số 1 theo dữ liệu OpenStreetMap. Eaton Park và Palm River sẽ được đánh dấu khi đối chiếu xong tọa độ; ESTORIA không tự ước lượng vị trí hay vẽ tuyến quy hoạch.</p>
 </div></section>
 
 <section class="band" style="background:#EFEBE1"><div class="wrap">
