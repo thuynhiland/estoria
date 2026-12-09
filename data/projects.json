@@ -1,0 +1,95 @@
+{
+ "updated": "2026-12-09",
+ "items": [
+  {
+   "id": "sala-sarene-savila",
+   "name": "Sala – Sarene và Savila",
+   "area": "thu-thiem-quan-2",
+   "page": "https://estoria.vn/du-an/sala-sarene-savila.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "the-global-city",
+   "name": "The Global City",
+   "area": "thu-thiem-quan-2",
+   "page": "https://estoria.vn/du-an/the-global-city.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "palm-river",
+   "name": "Palm River – Palm City",
+   "area": "thu-thiem-quan-2",
+   "page": "https://estoria.vn/du-an/palm-river.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "eaton-park",
+   "name": "Eaton Park",
+   "area": "thu-thiem-quan-2",
+   "page": "https://estoria.vn/du-an/eaton-park.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "vinhomes-green-paradise-can-gio",
+   "name": "Vinhomes Green Paradise Cần Giờ",
+   "area": "can-gio",
+   "page": "https://estoria.vn/du-an/vinhomes-green-paradise-can-gio.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "vinhomes-saigon-park",
+   "name": "Vinhomes Saigon Park",
+   "area": "tay-bac-tay-nam",
+   "page": "https://estoria.vn/du-an/vinhomes-saigon-park.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "eco-retreat",
+   "name": "Eco Retreat",
+   "area": "tay-bac-tay-nam",
+   "page": "https://estoria.vn/du-an/eco-retreat.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "vinhomes-hai-van-bay",
+   "name": "Vinhomes Hải Vân Bay",
+   "area": "hai-van-bay",
+   "page": "https://estoria.vn/du-an/vinhomes-hai-van-bay.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "blanca-city",
+   "name": "Blanca City",
+   "area": "do-thi-bien",
+   "page": "https://estoria.vn/du-an/blanca-city.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  },
+  {
+   "id": "charmora-city",
+   "name": "Charmora City Nha Trang",
+   "area": "nha-trang",
+   "page": "https://estoria.vn/du-an/charmora-city.html",
+   "lat": null,
+   "lng": null,
+   "coord_source": null
+  }
+ ]
+}

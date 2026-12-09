@@ -1,0 +1,618 @@
+{
+ "updated": "2026-12-09",
+ "note": "Tọa độ chỉ điền khi có nguồn kiểm chứng; null = chưa hiển thị trên bản đồ.",
+ "items": [
+  {
+   "id": "sala-sarene-savila--cau-ba-son-cau-thu-thiem-2",
+   "name": "Cầu Ba Son (cầu Thủ Thiêm 2)",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Kết nối trực tiếp Thủ Thiêm với Quận 1",
+   "project_ids": [
+    "sala-sarene-savila"
+   ],
+   "project_page": "https://estoria.vn/du-an/sala-sarene-savila.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "sala-sarene-savila--ham-thu-thiem-cau-thu-thiem",
+   "name": "Hầm Thủ Thiêm, cầu Thủ Thiêm",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Đang vận hành",
+   "project_ids": [
+    "sala-sarene-savila"
+   ],
+   "project_page": "https://estoria.vn/du-an/sala-sarene-savila.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "sala-sarene-savila--dai-lo-mai-chi-tho-duong-nguyen-co-thach",
+   "name": "Đại lộ Mai Chí Thọ, đường Nguyễn Cơ Thạch",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Trục giao thông chính của khu vực",
+   "project_ids": [
+    "sala-sarene-savila"
+   ],
+   "project_page": "https://estoria.vn/du-an/sala-sarene-savila.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "sala-sarene-savila--metro-so-2-doan-ben-thanh-thu-thiem",
+   "name": "Metro số 2 đoạn Bến Thành – Thủ Thiêm",
+   "area": "thu-thiem-quan-2",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Khởi công 29/4/2026, dài khoảng 6,2 km, đi ngầm; mục tiêu hoàn thành từ quý III/2030",
+   "project_ids": [
+    "sala-sarene-savila"
+   ],
+   "project_page": "https://estoria.vn/du-an/sala-sarene-savila.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "sala-sarene-savila--cau-di-bo-qua-song-sai-gon",
+   "name": "Cầu đi bộ qua sông Sài Gòn",
+   "area": "thu-thiem-quan-2",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Nối Bến Bạch Đằng với Thủ Thiêm; hợp long 21/10/2026, đang hoàn thiện",
+   "project_ids": [
+    "sala-sarene-savila"
+   ],
+   "project_page": "https://estoria.vn/du-an/sala-sarene-savila.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "the-global-city--duong-do-xuan-hop",
+   "name": "Đường Đỗ Xuân Hợp",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Trục tiếp cận chính",
+   "project_ids": [
+    "the-global-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/the-global-city.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "the-global-city--cao-toc-tp-hcm-long-thanh-dau-giay",
+   "name": "Cao tốc TP.HCM – Long Thành – Dầu Giây",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Tiếp giáp phía Nam qua đường song hành",
+   "project_ids": [
+    "the-global-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/the-global-city.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "the-global-city--vanh-dai-2-vanh-dai-3-khu-vuc-phia-dong",
+   "name": "Vành đai 2, Vành đai 3 khu vực phía Đông",
+   "area": "thu-thiem-quan-2",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Theo tiến độ công bố của thành phố",
+   "project_ids": [
+    "the-global-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/the-global-city.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "palm-river--dai-lo-mai-chi-tho",
+   "name": "Đại lộ Mai Chí Thọ",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Kết nối Thủ Thiêm và trung tâm thành phố",
+   "project_ids": [
+    "palm-river"
+   ],
+   "project_page": "https://estoria.vn/du-an/palm-river.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "palm-river--cao-toc-tp-hcm-long-thanh-dau-giay",
+   "name": "Cao tốc TP.HCM – Long Thành – Dầu Giây",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Kết nối sân bay Long Thành và các tỉnh phía Đông",
+   "project_ids": [
+    "palm-river"
+   ],
+   "project_page": "https://estoria.vn/du-an/palm-river.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "palm-river--nut-giao-an-phu",
+   "name": "Nút giao An Phú",
+   "area": "thu-thiem-quan-2",
+   "status": "partially_operational",
+   "status_label": "Khai thác một phần",
+   "note": "Nhiều hạng mục đã thông xe; TP.HCM điều chỉnh thời gian hoàn thành dự án đến quý III/2027",
+   "project_ids": [
+    "palm-river"
+   ],
+   "project_page": "https://estoria.vn/du-an/palm-river.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "palm-river--duong-sat-thu-thiem-long-thanh",
+   "name": "Đường sắt Thủ Thiêm – Long Thành",
+   "area": "thu-thiem-quan-2",
+   "status": "preparation",
+   "status_label": "Chuẩn bị đầu tư",
+   "note": "Chuẩn bị đầu tư; đang xác minh mốc khởi công",
+   "project_ids": [
+    "palm-river"
+   ],
+   "project_page": "https://estoria.vn/du-an/palm-river.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "eaton-park--dai-lo-mai-chi-tho",
+   "name": "Đại lộ Mai Chí Thọ",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Mặt tiền dự án, kết nối Thủ Thiêm và trung tâm",
+   "project_ids": [
+    "eaton-park"
+   ],
+   "project_page": "https://estoria.vn/du-an/eaton-park.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "eaton-park--metro-so-1-ga-rach-chiec",
+   "name": "Metro số 1 – ga Rạch Chiếc",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Tuyến Bến Thành – Suối Tiên đã vận hành",
+   "project_ids": [
+    "eaton-park"
+   ],
+   "project_page": "https://estoria.vn/du-an/eaton-park.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "eaton-park--cao-toc-tp-hcm-long-thanh-dau-giay",
+   "name": "Cao tốc TP.HCM – Long Thành – Dầu Giây",
+   "area": "thu-thiem-quan-2",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Kết nối phía Đông",
+   "project_ids": [
+    "eaton-park"
+   ],
+   "project_page": "https://estoria.vn/du-an/eaton-park.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "eaton-park--nut-giao-an-phu",
+   "name": "Nút giao An Phú",
+   "area": "thu-thiem-quan-2",
+   "status": "partially_operational",
+   "status_label": "Khai thác một phần",
+   "note": "Nhiều hạng mục đã thông xe; TP.HCM điều chỉnh thời gian hoàn thành dự án đến quý III/2027",
+   "project_ids": [
+    "eaton-park"
+   ],
+   "project_page": "https://estoria.vn/du-an/eaton-park.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-green-paradise-can-gio--duong-sat-toc-do-cao-ben-thanh-can-gio-khoang-54-km",
+   "name": "Đường sắt tốc độ cao Bến Thành – Cần Giờ (khoảng 54 km)",
+   "area": "can-gio",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Mở rộng thi công từ 30/10/2026; mục tiêu chạy thử quý IV/2028, vận hành thương mại năm 2029",
+   "project_ids": [
+    "vinhomes-green-paradise-can-gio"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-green-paradise-can-gio.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-green-paradise-can-gio--cau-can-gio-khoang-6-3-km-thay-pha-binh-khanh",
+   "name": "Cầu Cần Giờ (khoảng 6,3 km, thay phà Bình Khánh)",
+   "area": "can-gio",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Động thổ 15/01/2026; dự kiến hợp long cuối 2028, khai thác năm 2029",
+   "project_ids": [
+    "vinhomes-green-paradise-can-gio"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-green-paradise-can-gio.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-green-paradise-can-gio--cau-phuoc-khanh-cao-toc-ben-luc-long-thanh",
+   "name": "Cầu Phước Khánh – cao tốc Bến Lức – Long Thành",
+   "area": "can-gio",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Đã thông xe",
+   "project_ids": [
+    "vinhomes-green-paradise-can-gio"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-green-paradise-can-gio.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-green-paradise-can-gio--nut-giao-duong-rung-sac",
+   "name": "Nút giao đường Rừng Sác",
+   "area": "can-gio",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Hoàn thành gác nhịp dầm thứ hai (ghi nhận 02/12/2026)",
+   "project_ids": [
+    "vinhomes-green-paradise-can-gio"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-green-paradise-can-gio.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-saigon-park--vanh-dai-3-tp-hcm-doan-cu-chi-hoc-mon-binh-chanh",
+   "name": "Vành đai 3 TP.HCM – đoạn Củ Chi, Hóc Môn, Bình Chánh",
+   "area": "tay-bac-tay-nam",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Mục tiêu thông xe năm 2026 theo kế hoạch TP.HCM",
+   "project_ids": [
+    "vinhomes-saigon-park"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-saigon-park.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-saigon-park--nang-cap-mo-rong-quoc-lo-22",
+   "name": "Nâng cấp, mở rộng Quốc lộ 22",
+   "area": "tay-bac-tay-nam",
+   "status": "planned",
+   "status_label": "Theo quy hoạch",
+   "note": "TP.HCM dự kiến khởi công trong quý IV/2026",
+   "project_ids": [
+    "vinhomes-saigon-park"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-saigon-park.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-saigon-park--quoc-lo-22-hien-huu",
+   "name": "Quốc lộ 22 hiện hữu",
+   "area": "tay-bac-tay-nam",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Trục kết nối chính về trung tâm và Tây Ninh",
+   "project_ids": [
+    "vinhomes-saigon-park"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-saigon-park.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "eco-retreat--cao-toc-tp-hcm-trung-luong",
+   "name": "Cao tốc TP.HCM – Trung Lương",
+   "area": "tay-bac-tay-nam",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Trục kết nối chính về TP.HCM",
+   "project_ids": [
+    "eco-retreat"
+   ],
+   "project_page": "https://estoria.vn/du-an/eco-retreat.html",
+   "checked": "08/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "eco-retreat--cao-toc-ben-luc-long-thanh",
+   "name": "Cao tốc Bến Lức – Long Thành",
+   "area": "tay-bac-tay-nam",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Đang hoàn thiện các đoạn còn lại theo công bố",
+   "project_ids": [
+    "eco-retreat"
+   ],
+   "project_page": "https://estoria.vn/du-an/eco-retreat.html",
+   "checked": "08/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "eco-retreat--vanh-dai-3-tp-hcm",
+   "name": "Vành đai 3 TP.HCM",
+   "area": "tay-bac-tay-nam",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Theo tiến độ công bố",
+   "project_ids": [
+    "eco-retreat"
+   ],
+   "project_page": "https://estoria.vn/du-an/eco-retreat.html",
+   "checked": "08/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-hai-van-bay--trung-tam-da-nang",
+   "name": "Trung tâm Đà Nẵng",
+   "area": "hai-van-bay",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Khoảng 10–15 phút di chuyển theo chủ đầu tư",
+   "project_ids": [
+    "vinhomes-hai-van-bay"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-hai-van-bay.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-hai-van-bay--san-bay-quoc-te-da-nang",
+   "name": "Sân bay quốc tế Đà Nẵng",
+   "area": "hai-van-bay",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Khoảng 20 phút",
+   "project_ids": [
+    "vinhomes-hai-van-bay"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-hai-van-bay.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-hai-van-bay--hue-hoi-an",
+   "name": "Huế, Hội An",
+   "area": "hai-van-bay",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Khoảng 45–50 phút",
+   "project_ids": [
+    "vinhomes-hai-van-bay"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-hai-van-bay.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "vinhomes-hai-van-bay--ga-duong-sat-toc-do-cao-bac-nam-tai-phuong-hai-van",
+   "name": "Ga đường sắt tốc độ cao Bắc – Nam tại phường Hải Vân",
+   "area": "hai-van-bay",
+   "status": "planned",
+   "status_label": "Theo quy hoạch",
+   "note": "Theo quy hoạch, chưa khởi công",
+   "project_ids": [
+    "vinhomes-hai-van-bay"
+   ],
+   "project_page": "https://estoria.vn/du-an/vinhomes-hai-van-bay.html",
+   "checked": "07/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "blanca-city--duong-3-thang-2",
+   "name": "Đường 3 Tháng 2",
+   "area": "do-thi-bien",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Trục ven biển, mặt tiền dự án",
+   "project_ids": [
+    "blanca-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/blanca-city.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "blanca-city--cao-toc-bien-hoa-vung-tau",
+   "name": "Cao tốc Biên Hòa – Vũng Tàu",
+   "area": "do-thi-bien",
+   "status": "under_construction",
+   "status_label": "Đang thi công",
+   "note": "Theo tiến độ công bố",
+   "project_ids": [
+    "blanca-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/blanca-city.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "blanca-city--quoc-lo-51",
+   "name": "Quốc lộ 51",
+   "area": "do-thi-bien",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Trục kết nối hiện hữu",
+   "project_ids": [
+    "blanca-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/blanca-city.html",
+   "checked": "05/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "charmora-city--khu-do-thi-trung-tam-hanh-chinh-moi-tinh-khanh-hoa",
+   "name": "Khu đô thị – trung tâm hành chính mới tỉnh Khánh Hòa",
+   "area": "nha-trang",
+   "status": "planned",
+   "status_label": "Theo quy hoạch",
+   "note": "Quy hoạch khoảng 642 ha tại phường Nam Nha Trang, đang triển khai theo đồ án",
+   "project_ids": [
+    "charmora-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/charmora-city.html",
+   "checked": "08/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "charmora-city--san-bay-quoc-te-cam-ranh",
+   "name": "Sân bay quốc tế Cam Ranh",
+   "area": "nha-trang",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Đang khai thác; dự án nằm trên hướng di chuyển từ sân bay vào Nha Trang",
+   "project_ids": [
+    "charmora-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/charmora-city.html",
+   "checked": "08/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  },
+  {
+   "id": "charmora-city--trung-tam-nha-trang-va-bai-bien-tran-phu",
+   "name": "Trung tâm Nha Trang và bãi biển Trần Phú",
+   "area": "nha-trang",
+   "status": "operational",
+   "status_label": "Đang khai thác",
+   "note": "Kết nối qua các trục đường hiện hữu phía Nam thành phố",
+   "project_ids": [
+    "charmora-city"
+   ],
+   "project_page": "https://estoria.vn/du-an/charmora-city.html",
+   "checked": "08/12/2026",
+   "lat": null,
+   "lng": null,
+   "geometry": null,
+   "source": null
+  }
+ ]
+}
