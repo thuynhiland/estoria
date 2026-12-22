@@ -93,6 +93,8 @@
     return '';
   }
   var project = detect();
+  // Dự án chưa mở bán: form ghi "đăng ký nhận tin", hỏi thêm loại căn. Khi mở bán, đổi thành false.
+  var soon = project === PROJECTS[3];
 
   /* ---------- Giao diện ---------- */
   var CSS = '.elf{max-width:760px;margin:26px auto 0;padding:clamp(18px,3vw,30px);background:#fff;color:#14202E;border-radius:18px;text-align:left;box-shadow:0 18px 50px rgba(0,0,0,.28)}' +
@@ -111,6 +113,7 @@
     '.elb[hidden]{display:none}' +
     '.elc{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;margin:auto;padding:18px 20px;border-radius:16px;background:#0F2A44;color:#F7F4EC;font:400 14px/1.55 "Be Vietnam Pro",system-ui,sans-serif;box-shadow:0 18px 50px rgba(0,0,0,.4)}' +
     '.elc a{color:#DCC49A}.elc div{display:flex;gap:10px;margin-top:12px}.elc button{flex:1;min-height:44px;border-radius:999px;border:1px solid #C9A96A;background:transparent;color:#F7F4EC;font:600 14px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}' +
+    '@media(max-width:899px){.toc a{color:#0F2A44!important;background:#fff}}' + // mục lục trên điện thoại: chữ đậm, đọc được
     '@media(max-width:600px){.elf .g{grid-template-columns:1fr}.es-form-on .fab{display:none}}';
 
   function el(html) { var d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; }
@@ -119,13 +122,15 @@
     var opts = PROJECTS.map(function (p) { return '<option' + (p === project ? ' selected' : '') + '>' + p + '</option>'; }).join('');
     if (!project) opts = '<option value="" selected>Chưa chọn</option>' + opts;
     var f = el('<form class="elf" id="dang-ky" novalidate>' +
-      '<h3>' + (project ? 'Nhận bảng hàng và lịch thanh toán' : 'Nhận tư vấn chọn dự án') + '</h3>' +
-      '<p>Để lại số Zalo, ESTORIA gửi thông tin theo đúng nhu cầu của anh/chị.</p>' +
+      '<h3>' + (soon ? 'Nhận tin Vinhomes Kỳ Hòa' : project ? 'Nhận bảng hàng và lịch thanh toán' : 'Nhận tư vấn chọn dự án') + '</h3>' +
+      '<p>' + (soon ? 'ESTORIA báo anh/chị khi có quyết định quy hoạch, mặt bằng, bảng giá và lịch mở bán chính thức. Không phải đóng tiền.' : 'Để lại số Zalo, ESTORIA gửi thông tin theo đúng nhu cầu của anh/chị.') + '</p>' +
       '<div class="g">' +
       '<label>Họ tên<input name="ten" autocomplete="name" required></label>' +
       '<label>Số điện thoại / Zalo<input name="sdt" type="tel" inputmode="tel" autocomplete="tel" required></label>' +
       '<label>Dự án<select name="da">' + opts + '</select></label>' +
       '<label>Nhu cầu<select name="nc"><option value="">Chưa chọn</option><option>Mua để ở</option><option>Nghỉ dưỡng</option><option>Đầu tư</option><option>Đặt lịch xem nhà mẫu</option><option>Ký gửi bán / cho thuê</option></select></label>' +
+      (soon ? '<label>Loại căn quan tâm<select name="lc"><option value="">Chưa chọn</option><option>Studio</option><option>1 phòng ngủ</option><option>2 phòng ngủ</option><option>3 phòng ngủ trở lên</option><option>Shophouse</option></select></label>' +
+        '<label>Ngân sách dự kiến<select name="ns"><option value="">Chưa chọn</option><option>Dưới 7 tỷ</option><option>7 – 10 tỷ</option><option>10 – 15 tỷ</option><option>Trên 15 tỷ</option></select></label>' : '') +
       '</div>' +
       '<label class="ck"><input type="checkbox" name="dy"><span>Tôi đồng ý để ESTORIA dùng thông tin này để liên hệ và tư vấn. <a href="' + POLICY + '" target="_blank" rel="noopener">Chính sách bảo mật</a></span></label>' +
       '<label class="ck"><input type="checkbox" name="tin"><span>Gửi tôi tin mới về giá, chính sách qua Zalo/điện thoại (không bắt buộc, dừng bất cứ lúc nào).</span></label>' +
@@ -147,16 +152,17 @@
       if (!e.dy.checked) { say('Anh/chị vui lòng đánh dấu đồng ý để ESTORIA được phép liên hệ.'); e.dy.focus(); return; }
       var da = e.da.value || 'Chưa chọn', nc = e.nc.value || 'Chưa chọn';
       btn.disabled = true; btn.textContent = 'Đang gửi...'; say('');
+      var them = soon ? { 'Loại căn': e.lc.value || 'Chưa chọn', 'Ngân sách': e.ns.value || 'Chưa chọn' } : {};
       fetch(CFG.form, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
+        body: JSON.stringify(Object.assign({
           _subject: 'ESTORIA – ' + da + ' – ' + ten,
           'Họ tên': ten, 'SĐT/Zalo': sdt, 'Dự án': da, 'Nhu cầu': nc,
           'Đồng ý nhận tin chăm sóc': e.tin.checked ? 'Có' : 'Không',
           'Trang gửi': location.origin + path, 'Trang vào đầu tiên': src.vao,
           'Nguồn': src.ref, 'Quảng cáo': src.utm || 'Không có'
-        })
+        }, them))
       }).then(function (r) {
         if (!r.ok) throw new Error(r.status);
         f.reset();
@@ -203,7 +209,7 @@
     }
     // Nút nổi, ẩn khi form đã hiện trên màn hình.
     if (target && 'IntersectionObserver' in window) {
-      var bar = el('<a class="elb" href="#' + (old ? 'ky-gui' : 'dang-ky') + '">Nhận bảng giá</a>');
+      var bar = el('<a class="elb" href="#' + (old ? 'ky-gui' : 'dang-ky') + '">' + (soon ? 'Nhận tin Kỳ Hòa' : 'Nhận bảng giá') + '</a>');
       document.body.appendChild(bar);
       new IntersectionObserver(function (es) {
         var on = es[es.length - 1].isIntersecting;
