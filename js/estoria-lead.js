@@ -122,8 +122,8 @@
     var opts = PROJECTS.map(function (p) { return '<option' + (p === project ? ' selected' : '') + '>' + p + '</option>'; }).join('');
     if (!project) opts = '<option value="" selected>Chưa chọn</option>' + opts;
     var f = el('<form class="elf" id="dang-ky" novalidate>' +
-      '<h3>' + (soon ? 'Nhận tin Vinhomes Kỳ Hòa' : project ? 'Nhận bảng hàng và lịch thanh toán' : 'Nhận tư vấn chọn dự án') + '</h3>' +
-      '<p>' + (soon ? 'ESTORIA báo anh/chị khi có quyết định quy hoạch, mặt bằng, bảng giá và lịch mở bán chính thức. Không phải đóng tiền.' : 'Để lại số Zalo, ESTORIA gửi thông tin theo đúng nhu cầu của anh/chị.') + '</p>' +
+      '<h3>' + (soon ? 'Nhận thông tin Vinhomes Kỳ Hòa' : project ? 'Nhận bảng hàng và lịch thanh toán' : 'Nhận tư vấn chọn dự án') + '</h3>' +
+      '<p>' + (soon ? 'Để lại số Zalo, ESTORIA gửi mặt bằng, bảng giá và lịch giới thiệu dự án khi chủ đầu tư công bố.' : 'Để lại số Zalo, ESTORIA gửi thông tin theo đúng nhu cầu của anh/chị.') + '</p>' +
       '<div class="g">' +
       '<label>Họ tên<input name="ten" autocomplete="name" required></label>' +
       '<label>Số điện thoại / Zalo<input name="sdt" type="tel" inputmode="tel" autocomplete="tel" required></label>' +
