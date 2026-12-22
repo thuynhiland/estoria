@@ -99,4 +99,5 @@ document.getElementById('pend').innerHTML='<b>Đang xác minh vị trí ('+D.pen
 const lg=L.control({position:innerWidth<820?'topright':'bottomright'});lg.onAdd=()=>{const d=L.DomUtil.create('div','legend');d.innerHTML='<b>Khu vực</b>'+Object.values(D.areas).map(a=>`<div><i style="background:${a.c}"></i>${es(a.n)}</div>`).join('')+'<div style="margin-top:4px"><span class="ic metro" style="display:inline-grid;width:16px;height:16px;font-size:9px;vertical-align:-3px;margin-right:6px">M</span>Ga Metro số 1</div><div><span class="ic bridge" style="display:inline-grid;width:16px;height:16px;font-size:9px;vertical-align:-3px;margin-right:6px">C</span>Cầu, hầm</div><div><span class="ic junction" style="display:inline-grid;width:16px;height:16px;font-size:9px;vertical-align:-3px;margin-right:6px">N</span>Nút giao</div>';L.DomEvent.disableClickPropagation(d);return d};lg.addTo(map);
 render();
 })();
-</script></body></html>
+</script><script src="/js/estoria-lead.js" defer></script>
+</body></html>
