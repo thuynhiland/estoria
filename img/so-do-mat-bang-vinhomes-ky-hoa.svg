@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1720" viewBox="20 40 900 860" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif">
+<title>Sơ đồ mặt bằng Vinhomes Kỳ Hòa (minh họa)</title>
+<rect x="20" y="40" width="900" height="860" fill="#F4EFE3"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linejoin="round" stroke-linecap="square">
+<path d="M20 92L920 122"/><path d="M152 60L94 362L320 940"/><path d="M752 116L772 392L868 698"/><path d="M500 940L920 685"/>
+</g>
+<g fill="none" stroke="#D9CDB2" stroke-width="2" stroke-dasharray="14 12">
+<path d="M20 92L920 122"/><path d="M152 60L94 362L320 940"/><path d="M752 116L772 392L868 698"/><path d="M500 940L920 685"/>
+</g>
+<path d="M190 130L720 150L738 395L833 698L690 785L602 554L270 720L130 360Z" fill="#EBDDB8" stroke="#C9A96A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M385 300L535 300L535 240L665 245L672 305L560 350L565 455L455 535Z" fill="#A9CBA0"/>
+<path d="M440 635L270 720L263 702L436 612Z" fill="#A9CBA0"/>
+<path d="M455 535L565 455L602 554L440 635Z" fill="#CFE3B8"/>
+<path d="M565 455L738 395L776 516L615 587Z" fill="#E9B9A6"/>
+<path d="M615 587L776 516L800 592L646 670Z" fill="#F2CFB9"/>
+<path d="M646 670L722 632L760 742L690 785Z" fill="#B9C6D6"/>
+<path d="M722 632L800 592L833 698L760 742Z" fill="#D9BFD8"/>
+<g fill="none" stroke="#F4EFE3" stroke-width="6" stroke-linecap="round"><path d="M400 318C470 330 500 380 505 470"/><path d="M552 262C570 330 520 380 470 400"/><circle cx="500" cy="395" r="42"/></g>
+<g fill="#6E9F68"><circle cx="415" cy="345" r="9"/><circle cx="430" cy="380" r="11"/><circle cx="440" cy="425" r="9"/><circle cx="455" cy="465" r="11"/><circle cx="475" cy="500" r="8"/><circle cx="545" cy="440" r="9"/><circle cx="548" cy="320" r="10"/><circle cx="590" cy="262" r="10"/><circle cx="625" cy="268" r="8"/><circle cx="640" cy="295" r="9"/><circle cx="595" cy="315" r="8"/><circle cx="300" cy="697" r="7"/><circle cx="335" cy="680" r="8"/><circle cx="370" cy="662" r="7"/><circle cx="405" cy="645" r="8"/></g>
+<g fill="none" stroke="#7FA065" stroke-width="3"><rect x="462" y="562" width="42" height="26" transform="rotate(-27 483 575)"/><rect x="545" y="520" width="42" height="26" transform="rotate(-27 566 533)"/></g>
+<g fill="#0F2A44" opacity=".18" transform="translate(9 10)"><rect x="215" y="165" width="46" height="125" rx="4"/><rect x="325" y="168" width="46" height="115" rx="4"/><rect x="435" y="172" width="46" height="115" rx="4"/><rect x="560" y="178" width="130" height="46" rx="4"/><rect x="583" y="324" width="130" height="44" rx="4" transform="rotate(-18 648 346)"/><rect x="242" y="363" width="46" height="135" rx="4" transform="rotate(-24 265 430)"/><rect x="307" y="513" width="46" height="135" rx="4" transform="rotate(-24 330 580)"/></g>
+<g fill="#0F2A44" stroke="#DCC49A" stroke-width="3"><rect x="215" y="165" width="46" height="125" rx="4"/><rect x="325" y="168" width="46" height="115" rx="4"/><rect x="435" y="172" width="46" height="115" rx="4"/><rect x="560" y="178" width="130" height="46" rx="4"/><rect x="583" y="324" width="130" height="44" rx="4" transform="rotate(-18 648 346)"/><rect x="242" y="363" width="46" height="135" rx="4" transform="rotate(-24 265 430)"/><rect x="307" y="513" width="46" height="135" rx="4" transform="rotate(-24 330 580)"/></g>
+<g font-weight="700" font-size="27" text-anchor="middle">
+<g fill="#F3E3B5"><text x="238" y="237">1</text><text x="348" y="235">1</text><text x="458" y="239">1</text><text x="625" y="211">1</text><text x="648" y="355">1</text><text x="265" y="440">1</text><text x="330" y="590">1</text></g>
+<g fill="#FFFFFF" stroke="#0F2A44" stroke-width="3"><circle cx="500" cy="395" r="23"/><circle cx="525" cy="555" r="23"/><circle cx="674" cy="488" r="23"/><circle cx="708" cy="592" r="23"/><circle cx="778" cy="667" r="23"/><circle cx="705" cy="707" r="23"/></g>
+<g fill="#0F2A44"><text x="500" y="405">2</text><text x="525" y="565">3</text><text x="674" y="498">4</text><text x="708" y="602">5</text><text x="778" y="677">6</text><text x="705" y="717">7</text></g>
+</g>
+<g font-weight="600" font-size="25" text-anchor="middle" fill="#0F2A44" paint-order="stroke" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round">
+<text transform="translate(455 115) rotate(2)">Cao Thắng nối dài</text>
+<text transform="translate(177 595) rotate(68.7)">Lê Hồng Phong</text>
+<text transform="translate(817 565) rotate(72.6)" font-size="22">Đường quy hoạch 20 m</text>
+<text transform="translate(784 777) rotate(-31.3)">Đường 3 Tháng 2</text>
+</g>
+<g font-style="italic" font-size="24" text-anchor="middle" fill="#7A6A48"><text x="545" y="672">Nhà hát</text><text x="545" y="702">Hòa Bình</text><text x="425" y="762">Việt Nam Quốc Tự</text></g>
+<text x="36" y="884" font-size="17" fill="#7A6A48">ESTORIA – Sơ đồ minh họa</text>
+</svg>
