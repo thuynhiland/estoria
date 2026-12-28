@@ -85,8 +85,8 @@
 
   /* ---------- Dự án của trang đang xem ---------- */
   var PROJECTS = ['Vinhomes Green Paradise Cần Giờ', 'Vinhomes Saigon Park', 'Vinhomes Hải Vân Bay', 'Vinhomes Kỳ Hòa',
-    'The Global City', 'Sala – Sarene, Savila', 'Eco Retreat', 'Blanca City', 'Charmora City', 'Palm River – Palm City', 'Eaton Park', 'Dự án khác'];
-  var RULES = [[/can-gio|green-paradise|vinh-ngoc|vinh-tien|rung-sac/, 0], [/saigon-park|hoc-mon/, 1], [/hai-van/, 2], [/ky-hoa/, 3],
+    'The Global City', 'Sala – Sarene, Savila', 'Eco Retreat', 'Blanca City', 'Charmora City', 'Palm River – Palm City', 'Eaton Park', 'Nhà ở xã hội Bà Điểm – Happy Home', 'Dự án khác'];
+  var RULES = [[/xa-hoi-ba-diem|happy-home/, 11], [/can-gio|green-paradise|vinh-ngoc|vinh-tien|rung-sac/, 0], [/saigon-park|hoc-mon/, 1], [/hai-van/, 2], [/ky-hoa/, 3],
     [/global-city/, 4], [/sala|sarene|savila/, 5], [/eco-retreat/, 6], [/blanca/, 7], [/charmora/, 8], [/palm-river/, 9], [/eaton/, 10]];
   function detect() {
     for (var i = 0; i < RULES.length; i++) if (RULES[i][0].test(path)) return PROJECTS[RULES[i][1]];
@@ -95,6 +95,8 @@
   var project = detect();
   // Dự án chưa mở bán: form ghi "đăng ký nhận tin", hỏi thêm loại căn. Khi mở bán, đổi thành false.
   var soon = project === PROJECTS[3];
+  // Nhà ở xã hội: chưa nhận hồ sơ, form chỉ ghi nhận tin và hỏi nhóm căn quan tâm.
+  var noxh = project === PROJECTS[11];
 
   /* ---------- Giao diện ---------- */
   var CSS = '.elf{max-width:760px;margin:26px auto 0;padding:clamp(18px,3vw,30px);background:#fff;color:#14202E;border-radius:18px;text-align:left;box-shadow:0 18px 50px rgba(0,0,0,.28)}' +
@@ -122,13 +124,14 @@
     var opts = PROJECTS.map(function (p) { return '<option' + (p === project ? ' selected' : '') + '>' + p + '</option>'; }).join('');
     if (!project) opts = '<option value="" selected>Chưa chọn</option>' + opts;
     var f = el('<form class="elf" id="dang-ky" novalidate>' +
-      '<h3>' + (soon ? 'Nhận thông tin Vinhomes Kỳ Hòa' : project ? 'Nhận bảng hàng và lịch thanh toán' : 'Nhận tư vấn chọn dự án') + '</h3>' +
-      '<p>' + (soon ? 'Để lại số Zalo, ESTORIA gửi mặt bằng, bảng giá và lịch giới thiệu dự án khi chủ đầu tư công bố.' : 'Để lại số Zalo, ESTORIA gửi thông tin theo đúng nhu cầu của anh/chị.') + '</p>' +
+      '<h3>' + (noxh ? 'Nhận tin nhà ở xã hội Bà Điểm' : soon ? 'Nhận thông tin Vinhomes Kỳ Hòa' : project ? 'Nhận bảng hàng và lịch thanh toán' : 'Nhận tư vấn chọn dự án') + '</h3>' +
+      '<p>' + (noxh ? 'Để lại số Zalo, ESTORIA báo khi chủ đầu tư công bố giá và lịch nhận hồ sơ.' : soon ? 'Để lại số Zalo, ESTORIA gửi mặt bằng, bảng giá và lịch giới thiệu dự án khi chủ đầu tư công bố.' : 'Để lại số Zalo, ESTORIA gửi thông tin theo đúng nhu cầu của anh/chị.') + '</p>' +
       '<div class="g">' +
       '<label>Họ tên<input name="ten" autocomplete="name" required></label>' +
       '<label>Số điện thoại / Zalo<input name="sdt" type="tel" inputmode="tel" autocomplete="tel" required></label>' +
       '<label>Dự án<select name="da">' + opts + '</select></label>' +
       '<label>Nhu cầu<select name="nc"><option value="">Chưa chọn</option><option>Mua để ở</option><option>Nghỉ dưỡng</option><option>Đầu tư</option><option>Đặt lịch xem nhà mẫu</option><option>Ký gửi bán / cho thuê</option></select></label>' +
+      (noxh ? '<label>Nhóm căn quan tâm<select name="lc"><option value="">Chưa chọn</option><option>Mua nhà ở xã hội</option><option>Thuê nhà ở xã hội</option><option>Căn hộ thương mại</option></select></label>' : '') +
       (soon ? '<label>Loại căn quan tâm<select name="lc"><option value="">Chưa chọn</option><option>Studio</option><option>1 phòng ngủ</option><option>2 phòng ngủ</option><option>3 phòng ngủ trở lên</option><option>Shophouse</option></select></label>' +
         '<label>Ngân sách dự kiến<select name="ns"><option value="">Chưa chọn</option><option>Dưới 7 tỷ</option><option>7 – 10 tỷ</option><option>10 – 15 tỷ</option><option>Trên 15 tỷ</option></select></label>' : '') +
       '</div>' +
@@ -152,7 +155,7 @@
       if (!e.dy.checked) { say('Anh/chị vui lòng đánh dấu đồng ý để ESTORIA được phép liên hệ.'); e.dy.focus(); return; }
       var da = e.da.value || 'Chưa chọn', nc = e.nc.value || 'Chưa chọn';
       btn.disabled = true; btn.textContent = 'Đang gửi...'; say('');
-      var them = soon ? { 'Loại căn': e.lc.value || 'Chưa chọn', 'Ngân sách': e.ns.value || 'Chưa chọn' } : {};
+      var them = noxh ? { 'Nhóm căn': e.lc.value || 'Chưa chọn' } : soon ? { 'Loại căn': e.lc.value || 'Chưa chọn', 'Ngân sách': e.ns.value || 'Chưa chọn' } : {};
       fetch(CFG.form, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -209,7 +212,7 @@
     }
     // Nút nổi, ẩn khi form đã hiện trên màn hình.
     if (target && 'IntersectionObserver' in window) {
-      var bar = el('<a class="elb" href="#' + (old ? 'ky-gui' : 'dang-ky') + '">' + (soon ? 'Nhận tin Kỳ Hòa' : 'Nhận bảng giá') + '</a>');
+      var bar = el('<a class="elb" href="#' + (old ? 'ky-gui' : 'dang-ky') + '">' + (noxh ? 'Nhận tin mở hồ sơ' : soon ? 'Nhận tin Kỳ Hòa' : 'Nhận bảng giá') + '</a>');
       document.body.appendChild(bar);
       new IntersectionObserver(function (es) {
         var on = es[es.length - 1].isIntersecting;
